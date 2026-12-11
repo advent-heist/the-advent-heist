@@ -6,6 +6,7 @@
     <meta name="theme-color" content="#0d1414" />
     <title>Puzzle 02 | The Advent Heist</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="nonogram.css" />
   </head>
   <body>
     <header class="site-header">
@@ -14,12 +15,13 @@
           ><span class="logo-icon">✦</span> THE ADVENT HEIST</a
         >
         <nav class="desktop-nav" aria-label="Main navigation">
-          <a href="index.html">HOME</a
-          ><a href="instructions.html">INSTRUCTIONS</a
-          ><a href="puzzle1.html">PUZZLE 01</a
-          ><a class="active" aria-current="page" href="puzzle2.html"
+          <a href="index.html">HOME</a>
+          <a href="instructions.html">INSTRUCTIONS</a>
+          <a href="puzzle1.html">PUZZLE 01</a>
+          <a class="active" aria-current="page" href="puzzle2.html"
             >PUZZLE 02</a
           >
+          <a href="newspaper.html">NEWSPAPER</a>
         </nav>
         <button
           class="mobile-toggle"
@@ -30,41 +32,217 @@
         </button>
       </div>
       <nav class="mobile-nav" aria-label="Mobile navigation">
-        <a href="index.html">Home</a><a href="instructions.html">Instructions</a
-        ><a href="puzzle1.html">Puzzle 01</a
-        ><a href="puzzle2.html">Puzzle 02</a>
+        <a href="index.html">Home</a>
+        <a href="instructions.html">Instructions</a>
+        <a href="puzzle1.html">Puzzle 01</a>
+        <a href="puzzle2.html" aria-current="page">Puzzle 02</a>
+        <a href="newspaper.html">Newspaper</a>
       </nav>
     </header>
     <main>
       <div class="shell page-header">
-        <div class="eyebrow">FILLER TEXT</div>
-        <h1 class="page-title">PUZZLE TWO</h1>
-        <p class="page-subtitle">Insert text here.</p>
+        <div class="eyebrow">CLASSIFIED MISSION FILE 02</div>
+        <h1 class="page-title">
+          PUZZLE <span class="nonogram-accent">TWO</span>
+        </h1>
+        <p class="page-subtitle">
+          Solve the Nonogram right here — no printing needed. Your progress is
+          saved on this device.
+        </p>
       </div>
       <div class="shell page-main">
-        <div class="panel">
+        <section
+          class="panel nonogram-panel"
+          aria-labelledby="nonogram-heading"
+        >
           <div class="puzzle-header">
             <div>
               <div class="eyebrow">CHALLENGE 02</div>
-              <h2>Second clue</h2>
+              <h2 id="nonogram-heading">Nonograms</h2>
             </div>
-            <span class="tag">PENDING</span>
+            <span class="tag">MISSION 02</span>
           </div>
-          <div class="puzzle-placeholder">
-            <div class="symbol">◇</div>
-            <strong>Puzzle coming soon</strong>
-            <p>This is where the second puzzle will go.</p>
+          <div class="nonogram-briefing">
+            <strong>✦ YOUR OBJECTIVE</strong>
+            <p>
+              Use the row and column numbers to work out which squares to fill.
+              Each number is a group of filled squares; separate groups with at
+              least one empty square. The printed Xs are fixed and cannot be
+              changed.
+            </p>
           </div>
-          <p class="note">This page is a placeholder.</p>
-          <a href="puzzle1.html" class="back-link">← BACK TO PUZZLE 01</a>
-        </div>
+
+          <div class="nonogram-toolbar" aria-label="How to mark the puzzle">
+            <fieldset class="nonogram-tools">
+              <legend>HOW TO PLAY — CHOOSE WHAT YOU WANT TO DO</legend>
+              <p class="nonogram-tool-instruction">
+                Select one option, then click any square on the puzzle.
+              </p>
+              <div class="nonogram-tool-options">
+                <label
+                  ><input
+                    type="radio"
+                    name="nonogram-mode"
+                    value="fill"
+                    checked
+                  />
+                  <span
+                    ><b class="tool-symbol fill-symbol" aria-hidden="true">■</b
+                    ><span class="tool-copy"
+                      ><strong>Fill in a Square</strong
+                      ><small>Colour the square dark green</small></span
+                    ><b class="selected-check" aria-hidden="true">✓</b></span
+                  >
+                </label>
+                <label
+                  ><input type="radio" name="nonogram-mode" value="cross" />
+                  <span
+                    ><b class="tool-symbol cross-symbol" aria-hidden="true">✕</b
+                    ><span class="tool-copy"
+                      ><strong>Mark with an X</strong
+                      ><small>Mark a square you think is empty</small></span
+                    ><b class="selected-check" aria-hidden="true">✓</b></span
+                  >
+                </label>
+                <label
+                  ><input type="radio" name="nonogram-mode" value="erase" />
+                  <span
+                    ><b class="tool-symbol erase-symbol" aria-hidden="true">⌫</b
+                    ><span class="tool-copy"
+                      ><strong>Remove My Mark</strong
+                      ><small>Clear a square you marked</small></span
+                    ><b class="selected-check" aria-hidden="true">✓</b></span
+                  >
+                </label>
+              </div>
+            </fieldset>
+            <button type="button" class="nonogram-reset" id="nonogram-reset">
+              Start Again — Clear All Answers
+            </button>
+          </div>
+          <p class="nonogram-tip">
+            Tip: Click a filled or X-marked square again with the same tool to
+            undo it. Your progress saves automatically.
+          </p>
+
+          <div class="nonogram-document">
+            <div class="nonogram-document-top">
+              <span>✦ THE ADVENT HEIST</span><span>FILE 002 • TOP SECRET</span>
+            </div>
+            <h3 class="nonogram-document-title">NONOGRAMS</h3>
+            <div
+              class="nonogram-board"
+              id="nonogram-board"
+              aria-label="Interactive 16 by 16 nonogram puzzle"
+            >
+              <div class="nonogram-corner" aria-hidden="true">
+                <span>16 × 16</span>
+              </div>
+              <div
+                class="nonogram-column-clues"
+                id="nonogram-column-clues"
+                aria-label="Column clues"
+              ></div>
+              <div
+                class="nonogram-row-clues"
+                id="nonogram-row-clues"
+                aria-label="Row clues"
+              ></div>
+              <div
+                class="nonogram-grid"
+                id="nonogram-grid"
+                role="group"
+                aria-label="Playable 16 by 16 grid"
+              ></div>
+            </div>
+            <div class="nonogram-document-bottom">
+              ✦ FOLLOW THE CLUES • COMPLETE THE HEIST ✦
+            </div>
+          </div>
+
+          <p
+            class="nonogram-progress"
+            id="nonogram-progress"
+            role="status"
+            aria-live="polite"
+          >
+            Progress saves automatically in this browser.
+          </p>
+          <p class="nonogram-note">
+            Only the filled squares count towards solving the puzzle. Adding X
+            marks is optional.
+          </p>
+          <div class="nonogram-navigation">
+            <a class="btn btn-outline" href="puzzle1.html">← PREVIOUS PUZZLE</a>
+            <a class="btn btn-primary" href="index.html">BACK TO HOME ↗</a>
+          </div>
+        </section>
       </div>
     </main>
+    <!-- Custom confirmation dialog: replaces the browser's native confirm() alert. -->
+    <dialog
+      class="heist-dialog"
+      id="nonogram-reset-dialog"
+      aria-labelledby="reset-dialog-title"
+      aria-describedby="reset-dialog-description"
+    >
+      <div class="heist-dialog-content">
+        <div class="heist-dialog-symbol" aria-hidden="true">✦</div>
+        <div class="eyebrow">MISSION CONTROL</div>
+        <h2 id="reset-dialog-title">Start Again?</h2>
+        <p id="reset-dialog-description">
+          This will clear all the squares you've filled in and all the Xs you've
+          added. The original puzzle clues and fixed Xs will stay.
+        </p>
+        <div class="heist-dialog-actions">
+          <button
+            type="button"
+            class="heist-dialog-cancel"
+            id="reset-dialog-cancel"
+          >
+            Keep My Answers
+          </button>
+          <button
+            type="button"
+            class="heist-dialog-confirm"
+            id="reset-dialog-confirm"
+          >
+            Yes, Clear My Answers
+          </button>
+        </div>
+      </div>
+    </dialog>
+    <!-- Completed puzzle popup: appears once per solve; no native alerts. -->
+    <dialog
+      class="heist-dialog"
+      id="nonogram-complete-dialog"
+      aria-labelledby="complete-dialog-title"
+      aria-describedby="complete-dialog-description"
+    >
+      <div class="heist-dialog-content">
+        <div class="heist-dialog-symbol" aria-hidden="true">✦</div>
+        <div class="eyebrow">MISSION COMPLETE</div>
+        <h2 id="complete-dialog-title">Well Done!</h2>
+        <p id="complete-dialog-description">
+          You've solved it! Keep note of your answer.
+        </p>
+        <div class="heist-dialog-actions">
+          <button
+            type="button"
+            class="heist-dialog-cancel"
+            id="complete-dialog-close"
+          >
+            Continue
+          </button>
+        </div>
+      </div>
+    </dialog>
     <footer class="footer">
       <div class="shell footer-inner">
         <span>© THE ADVENT HEIST</span><span>CONFIDENTIAL</span>
       </div>
     </footer>
     <script src="script.js"></script>
+    <script src="nonogram.js"></script>
   </body>
 </html>

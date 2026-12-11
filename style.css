@@ -532,3 +532,361 @@ button {
     transition: none;
   }
 }
+
+/* =========================================
+   THE ADVENT HEIST - RULES PAGE
+========================================= */
+
+.red-text {
+  color: var(--red);
+}
+
+/* Main rules panel */
+
+.rules-panel {
+  max-width: 900px;
+}
+
+.rules-intro {
+  text-align: center;
+}
+
+.rules-intro .stamp {
+  margin-bottom: 25px;
+}
+
+.rules-intro h2 {
+  color: var(--cream);
+  margin-bottom: 15px;
+}
+
+.rules-intro p {
+  max-width: 620px;
+  margin: 0 auto;
+  font-size: 15px;
+}
+
+/* Individual rules */
+
+.rules-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.rules-list .rule {
+  padding: 25px 0;
+  gap: 25px;
+  align-items: flex-start;
+  border-bottom: 1px solid var(--line);
+  transition: background 0.2s ease;
+}
+
+.rules-list .rule:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.rules-list .rule:hover {
+  background: rgba(215, 182, 118, 0.035);
+}
+
+/* Red numbered circles */
+
+.rules-list .rule-number {
+  min-width: 52px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #bd4844, #722b2d);
+  border: 1px solid #d66a61;
+  color: var(--cream);
+  font-family: "Special Elite", serif;
+  font-size: 19px;
+  flex-shrink: 0;
+}
+
+/* Rule headings and descriptions */
+
+.rules-list .rule h3 {
+  font-family: "Special Elite", Georgia, serif;
+  color: var(--gold);
+  font-size: 21px;
+  font-weight: 400;
+  margin: 2px 0 10px;
+}
+
+.rules-list .rule p {
+  color: var(--cream);
+  opacity: 0.85;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* RPG game link */
+
+.game-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 5px;
+  transition: color 0.2s ease;
+}
+
+.game-link:hover {
+  color: var(--cream);
+}
+
+/* Ending section */
+
+.rules-ending {
+  text-align: center;
+  margin-top: 55px;
+  padding: 45px 20px;
+  background: rgba(13, 20, 20, 0.55);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  position: relative;
+}
+
+.rules-ending::before {
+  content: "✦";
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--gold);
+  font-size: 25px;
+  background: var(--surface);
+  padding: 0 12px;
+}
+
+.rules-ending h2 {
+  font-family: "Special Elite", Georgia, serif;
+  font-size: clamp(30px, 5vw, 46px);
+  line-height: 1.3;
+  margin: 20px 0;
+}
+
+.rules-ending h2 span {
+  color: var(--red);
+}
+
+.rules-ending p {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.rules-ending .button-row {
+  justify-content: center;
+  margin-top: 30px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 760px) {
+  .rules-panel {
+    padding: 25px 20px;
+  }
+
+  .rules-list .rule {
+    gap: 15px;
+    padding: 22px 0;
+  }
+
+  .rules-list .rule-number {
+    min-width: 42px;
+    width: 42px;
+    height: 42px;
+    font-size: 16px;
+  }
+
+  .rules-list .rule h3 {
+    font-size: 18px;
+  }
+
+  .rules-list .rule p {
+    font-size: 14px;
+  }
+
+  .rules-ending {
+    padding: 35px 15px;
+  }
+
+  .rules-ending .button-row {
+    flex-direction: column;
+  }
+
+  .rules-ending .btn {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   THE ADVENT HEIST - PUZZLE PAGES
+========================================== */
+
+/* Red accent on page titles */
+
+.puzzle-accent {
+  color: var(--red);
+}
+
+/* Wider panels for readable puzzles */
+
+.puzzle-panel {
+  max-width: 950px;
+}
+
+/* Puzzle header */
+
+.puzzle-panel .puzzle-header {
+  margin-bottom: 28px;
+}
+
+.puzzle-panel .puzzle-header h2 {
+  color: var(--cream);
+  margin: 10px 0 0;
+}
+
+/* Mission briefing */
+
+.puzzle-briefing {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  padding: 22px 25px;
+  margin-bottom: 35px;
+  background: rgba(215, 182, 118, 0.055);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  border-radius: 5px;
+}
+
+.puzzle-briefing-icon {
+  color: var(--gold);
+  font-size: 25px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.puzzle-briefing strong {
+  display: block;
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 0.17em;
+  margin-bottom: 8px;
+}
+
+.puzzle-briefing p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Framed puzzle image */
+
+.puzzle-image-frame {
+  background: #101918;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+.puzzle-frame-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 8px 19px;
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+/* Keep original image proportions */
+
+.puzzle-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  margin: 0 auto;
+  background: white;
+  border: 1px solid rgba(215, 182, 118, 0.4);
+  border-radius: 3px;
+}
+
+/* Bottom of classified file */
+
+.puzzle-frame-footer {
+  text-align: center;
+  padding: 20px 5px 5px;
+  color: var(--gold);
+  font-family: "Special Elite", Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+/* Additional note */
+
+.puzzle-note {
+  text-align: center;
+  margin: 23px 0 0;
+}
+
+/* Navigation buttons */
+
+.puzzle-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding-top: 30px;
+  margin-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+/* Mobile layout */
+
+@media (max-width: 760px) {
+  .puzzle-panel {
+    padding: 20px 15px;
+  }
+
+  .puzzle-briefing {
+    padding: 18px 15px;
+    gap: 12px;
+    margin-bottom: 25px;
+  }
+
+  .puzzle-image-frame {
+    padding: 8px;
+  }
+
+  .puzzle-frame-label {
+    font-size: 9px;
+    letter-spacing: 0.06em;
+  }
+
+  .puzzle-frame-footer {
+    font-size: 10px;
+    line-height: 1.6;
+  }
+
+  .puzzle-navigation {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .puzzle-navigation .btn {
+    width: 100%;
+  }
+}

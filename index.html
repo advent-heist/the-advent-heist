@@ -7,90 +7,187 @@
     <title>The Advent Heist | Home</title>
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
     <header class="site-header">
       <div class="shell header-inner">
-        <a class="logo" href="index.html"
-          ><span class="logo-icon">✦</span> THE ADVENT HEIST</a
-        >
+        <a class="logo" href="index.html">
+          <span class="logo-icon">✦</span> THE ADVENT HEIST
+        </a>
+
         <nav class="desktop-nav" aria-label="Main navigation">
-          <a class="active" aria-current="page" href="index.html">HOME</a
-          ><a href="instructions.html">INSTRUCTIONS</a
-          ><a href="puzzle1.html">PUZZLE 01</a
-          ><a href="puzzle2.html">PUZZLE 02</a>
+          <a class="active" aria-current="page" href="index.html">HOME</a>
+          <a href="instructions.html">INSTRUCTIONS</a>
+          <a href="puzzle1.html">PUZZLE 01</a>
+          <a href="puzzle2.html">PUZZLE 02</a>
+          <a href="newspaper.html">NEWSPAPER</a>
         </nav>
+
         <button
           class="mobile-toggle"
           aria-label="Toggle navigation"
           aria-expanded="false"
+          aria-controls="mobile-navigation"
         >
           ☰
         </button>
       </div>
-      <nav class="mobile-nav" aria-label="Mobile navigation">
-        <a href="index.html">Home</a><a href="instructions.html">Instructions</a
-        ><a href="puzzle1.html">Puzzle 01</a
-        ><a href="puzzle2.html">Puzzle 02</a>
+
+      <nav
+        class="mobile-nav"
+        id="mobile-navigation"
+        aria-label="Mobile navigation"
+      >
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="instructions.html">Instructions</a>
+        <a href="puzzle1.html">Puzzle 01</a>
+        <a href="puzzle2.html">Puzzle 02</a>
+        <a href="newspaper.html">Newspaper</a>
       </nav>
     </header>
+
     <main>
+      <!-- HERO SECTION -->
+
       <section class="shell hero">
         <div>
-          <div class="eyebrow">INSERT TEXT HERE</div>
-          <h1>THE<br />ADVENT<br /><em>HEIST</em></h1>
-          <p class="hero-desc">INSERT TEXT HERE</p>
+          <div class="eyebrow">A CHRISTMAS ADVENTURE AWAITS</div>
+
+          <h1>
+            THE<br />
+            ADVENT<br />
+            <em>HEIST</em>
+          </h1>
+
+          <p class="hero-desc">
+            A town full of secrets. A legendary diamond. And a Christmas heist
+            waiting to unfold.
+            <br /><br />
+            Explore the clues, solve the puzzles and uncover the mysteries
+            hidden throughout the town. But remember — there can only be one
+            winner.
+            <br /><br />
+            Have you got what it takes to pull off The Advent Heist?
+          </p>
+
           <div class="button-row">
-            <a class="btn btn-primary" href="instructions.html">RULES PAGE ↗</a
-            ><a class="btn btn-outline" href="#mission-files">VIEW TASKS</a>
+            <a class="btn btn-primary" href="instructions.html">
+              READ THE RULES ↗
+            </a>
+
+            <a class="btn btn-outline" href="#mission-files">
+              EXPLORE THE FILES
+            </a>
           </div>
         </div>
+
         <div class="hero-art" aria-hidden="true">
-          <span class="snow one">✳</span><span class="snow two">✳</span>
+          <span class="snow one">✳</span>
+          <span class="snow two">✳</span>
+
           <div class="orbit">
             <div class="case">
-              <span class="case-lock">♙</span
-              ><span class="case-label">INSERT TEXT<br />HERE</span>
+              <span class="case-lock">♙</span>
+
+              <span class="case-label">
+                YOUR MISSION<br />
+                AWAITS
+              </span>
             </div>
           </div>
         </div>
       </section>
+
+      <!-- MISSION FILES -->
+
       <section class="section" id="mission-files">
         <div class="shell">
           <div class="section-top">
             <div>
-              <div class="eyebrow">YOUR NEXT STEPS</div>
-              <h2>Files</h2>
+              <div class="eyebrow">CLASSIFIED DOCUMENTS</div>
+              <h2>Mission Files</h2>
             </div>
-            <p class="muted">Everything you need to get started.</p>
+
+            <p class="muted">
+              Everything you need to begin your adventure. Choose a file to get
+              started.
+            </p>
           </div>
+
           <div class="cards">
+            <!-- RULES -->
+
             <article class="card">
               <div class="num">00 /</div>
-              <h3>Rules</h3>
-              <p>Read the rules and find out how the game works.</p>
-              <a href="instructions.html">OPEN FILE ↗</a>
+
+              <h3>Rules of the Heist</h3>
+
+              <p>
+                Every great heist needs a plan. Learn the rules, discover your
+                objective and prepare for the challenge ahead.
+              </p>
+
+              <a href="instructions.html"> READ THE RULES ↗ </a>
             </article>
+
+            <!-- PUZZLE 1 -->
+
             <article class="card">
               <div class="num">01 /</div>
-              <h3>Puzzle one</h3>
-              <p>Insert text here</p>
-              <a href="puzzle1.html">OPEN FILE ↗</a>
+
+              <h3>Tricirca</h3>
+
+              <p>
+                Numbers, symbols and hidden values. Study the triangles
+                carefully and work out the missing answers.
+              </p>
+
+              <a href="puzzle1.html"> OPEN PUZZLE 01 ↗ </a>
             </article>
+
+            <!-- PUZZLE 2 -->
+
             <article class="card">
               <div class="num">02 /</div>
-              <h3>Puzzle two</h3>
-              <p>Insert text here</p>
-              <a href="puzzle2.html">OPEN FILE ↗</a>
+
+              <h3>Nonograms</h3>
+
+              <p>
+                Put your powers of deduction to the test. Use the number clues
+                to fill in the grid and reveal the hidden picture.
+              </p>
+
+              <a href="puzzle2.html"> OPEN PUZZLE 02 ↗ </a>
+            </article>
+
+            <!-- NEWSPAPER -->
+
+            <article class="card">
+              <div class="num">03 /</div>
+
+              <h3>The Town Citizen</h3>
+
+              <p>
+                Extra! Extra! Read all about it! Catch up on the latest town
+                news, browse the advertisements and search for clues hidden in
+                the headlines.
+              </p>
+
+              <a href="newspaper.html"> READ THE NEWSPAPER ↗ </a>
             </article>
           </div>
         </div>
       </section>
     </main>
+
     <footer class="footer">
       <div class="shell footer-inner">
-        <span>© THE ADVENT HEIST</span><span>CONFIDENTIAL</span>
+        <span>© THE ADVENT HEIST</span>
+        <span>GAME CREATED BY MICK WILLS</span>
+        <span>WEBSITE CREATED BY HANNAH WILLS</span>
       </div>
     </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
