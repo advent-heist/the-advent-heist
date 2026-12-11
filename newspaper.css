@@ -1,113 +1,697 @@
-@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=UnifrakturCook:wght@700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=UnifrakturCook:wght@700&display=swap");
 /* All styles scoped to the newspaper section */
-.news-wrap{padding:48px 0 95px;max-width:1120px}.news-intro{text-align:center;margin:0 auto 28px;max-width:760px}.news-intro h1{font-family:'Special Elite',Georgia,serif;font-size:clamp(36px,6vw,66px);font-weight:400;margin:14px 0}.news-intro p{color:var(--muted,#aebbb0);line-height:1.7}.reader-toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;max-width:920px;margin:18px auto}.reader-btn,.page-chooser select{background:#1b2926;border:1px solid #ad9360;color:#f7eed9;border-radius:4px;padding:12px 15px;font:600 13px 'DM Sans',sans-serif;cursor:pointer;min-height:44px}.reader-btn:hover:not(:disabled),.reader-btn:focus-visible{background:#2d453d}.reader-btn:disabled{opacity:.4;cursor:not-allowed}.page-chooser{display:flex;align-items:center;gap:10px;color:#d7b676;font:600 12px 'DM Sans',sans-serif}.page-chooser select{max-width:195px}.reader-count{text-align:center;color:#d7b676;font-size:12px;letter-spacing:.1em;margin:5px 0 16px}.reader-hint{font-size:12px;color:#aebbb0}.paper-reader{max-width:920px;margin:0 auto;touch-action:pan-y}.paper-page{--ink:#261c14;--paper:#f3e4c8;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background-color:var(--paper);background-image:radial-gradient(circle at 5% 8%,rgba(128,76,36,.13),transparent 28%),radial-gradient(circle at 89% 92%,rgba(116,80,36,.15),transparent 32%),repeating-linear-gradient(0deg,rgba(84,61,31,.018) 0 1px,transparent 1px 5px);border:2px solid #b99d6d;outline:1px solid #6d5337;outline-offset:-10px;box-shadow:0 12px 45px #0008;padding:clamp(18px,3.4vw,37px);min-height:700px;overflow-wrap:anywhere}.paper-page[hidden]{display:none!important}.paper-page *{box-sizing:border-box}.paper-page p{line-height:1.45}.paper-page a{color:#442f1b;text-decoration:underline;text-underline-offset:3px}.paper-page button{font:inherit}.paper-masthead{text-align:center}.masthead-kicker{font:700 11px 'DM Sans',sans-serif;letter-spacing:.23em;margin:0 0 4px}.masthead-name{font-family:'UnifrakturCook',Georgia,serif;font-weight:700;font-size:clamp(47px,9vw,100px);line-height:1.03;letter-spacing:-.04em;white-space:normal}.edition-band{font-size:clamp(19px,3.7vw,33px);font-weight:bold;font-style:italic;border-top:5px double #2e241a;border-bottom:5px double #2e241a;background:rgba(72,48,31,.1);padding:5px;margin-top:10px}.paper-meta,.inner-paper-head{display:flex;justify-content:space-between;gap:8px;font-size:11px;font-weight:bold;border-bottom:2px solid #35291d;padding:10px 0 7px}.front-ticker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:3px double #35291d;gap:0}.front-ticker>div{padding:15px 12px;border-right:1px solid #5d4a36}.front-ticker>div:last-child{border:0}.front-ticker small,.paper-bottom-stories small,.article-card small,.article-label,.ad-caption,.puzzle-index{display:block;font:700 10px 'DM Sans',sans-serif;letter-spacing:.12em;color:#755b40}.front-ticker strong{display:block;font-size:clamp(16px,2.2vw,22px);line-height:1.05;margin:7px 0}.front-ticker span{display:block;font-size:13px;line-height:1.3}.front-lead{display:grid;grid-template-columns:1.4fr .75fr;gap:14px;border-bottom:3px double #35291d;padding:20px 0}.headline{font-size:clamp(27px,5vw,45px);line-height:1.02;margin:9px 0}.headline.jumbo{text-transform:uppercase;font-size:clamp(37px,5.5vw,60px);letter-spacing:-.04em}.deck{font-size:clamp(17px,2.5vw,23px);font-style:italic;font-weight:700;margin:8px 0 13px}.article-columns{columns:2;column-gap:16px;font-size:14px}.article-columns p{margin:0 0 9px}.front-portrait{min-height:290px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:3px double #4e3a26;padding:12px;background:repeating-linear-gradient(135deg,#cab28c 0 3px,#ead9b8 3px 7px);gap:10px}.portrait-symbol{font-size:80px;line-height:1}.front-portrait strong{font-size:clamp(19px,3vw,29px);font-style:italic}.front-portrait span:not(.portrait-symbol){font:700 11px 'DM Sans',sans-serif;letter-spacing:.13em}.front-portrait small{font-size:12px}.paper-link{background:none;color:#4a2e1b;border:0;padding:7px 0;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:bold}.paper-link:hover{text-decoration-thickness:2px}.paper-bottom-stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}.paper-bottom-stories>div{border-right:1px solid #513c2a;padding:16px 13px 4px}.paper-bottom-stories>div:first-child{padding-left:0}.paper-bottom-stories>div:last-child{padding-right:0;border:0}.paper-bottom-stories h3{line-height:1.1;font-size:21px;margin:8px 0}.paper-bottom-stories p{font-size:13px}.paper-footer{display:flex;justify-content:space-between;gap:10px;border-top:4px double #312317;padding-top:11px;margin-top:27px;font-size:11px;font-weight:bold;letter-spacing:.05em}.section-headline{font-size:clamp(38px,6vw,62px);margin:23px 0 4px;line-height:1.04;letter-spacing:-.04em}.paper-subhead{font-size:clamp(18px,2.5vw,25px);font-style:italic;border-bottom:3px double #3c2c1e;padding-bottom:15px;margin:0 0 23px}.news-two-col{display:grid;grid-template-columns:1fr 1fr;gap:19px}.news-stack{display:grid;gap:14px}.article-card{border-top:3px solid #4e3925;padding:11px 0}.article-card h3{font-size:clamp(24px,3vw,35px);line-height:1.08;margin:9px 0}.article-card p{font-size:16px;margin:9px 0}.engraving{display:grid;place-items:center;font-size:115px;background:repeating-linear-gradient(45deg,#d5bd98 0 2px,#f0dfc0 2px 6px);border:2px solid #63513a;margin:12px 0;min-height:190px}.editor-note{font-size:12px;font-style:italic;border-top:1px solid #6d5639;padding-top:10px;margin-top:20px}.ad-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.paper-ad{border:3px double #54402e;padding:22px 18px;min-height:265px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(255,246,220,.4)}.paper-ad h3{font-size:clamp(29px,4vw,43px);margin:8px 0;line-height:1.05}.paper-ad p{font-size:16px}.paper-ad .ad-offer{display:block;font-size:clamp(21px,3vw,33px)}.ad-ornament{font-size:39px;color:#695036}.ad-rule{border-top:1px solid #443020;padding-top:10px;width:70%;letter-spacing:.2em;font-size:11px}.ad-quote{font-size:clamp(20px,2.5vw,27px)!important;font-style:italic}.puzzles-paper-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.puzzle-paper-card{border:3px double #54402e;padding:24px;text-align:center;background:rgba(255,247,224,.5)}.puzzle-paper-card h3{font-size:clamp(29px,4vw,41px);margin:12px 0}.puzzle-paper-card p{font-size:17px}.puzzle-icon{font-size:75px;line-height:1.2}.paper-cta{display:inline-block!important;background:#23352d!important;color:#fff1d4!important;text-decoration:none!important;border:1px solid #6c5534;padding:13px 18px;min-height:44px;font:700 13px 'DM Sans',sans-serif;letter-spacing:.04em;margin:12px 0 3px}.paper-cta:hover,.paper-cta:focus-visible{background:#3e584a!important}.paper-notice{margin-top:25px;border:1px solid #4a3622;padding:16px;text-align:center}.paper-notice p{margin:6px 0}.stars-ornament{text-align:center;font-size:47px;letter-spacing:.3em;color:#685238;margin:35px 0}.zodiac-preview{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.zodiac-preview div{display:flex;align-items:center;justify-content:center;flex-direction:column;min-height:105px;border:1px solid #8c7150;background:rgba(255,247,224,.5)}.zodiac-preview span{font-size:40px}.zodiac-preview strong{font-size:17px}.horoscope-feature{text-align:center;margin:35px auto 12px;border-top:4px double #543d2a;padding:26px 12px}.horoscope-feature h3{font-size:clamp(30px,5vw,49px);margin:0;font-style:italic}.horoscope-feature p{font-size:22px;font-style:italic}.heist-feature{text-align:center;padding:27px;border:3px double #61462b;background:rgba(255,249,228,.3)}.heist-seal{font-size:70px}.heist-feature h3{font-size:clamp(32px,5vw,53px);line-height:1.1;margin:15px 0}.heist-feature p{font-size:19px;max-width:580px;margin:15px auto}.final-teasers{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:20px}.final-teasers p{border-top:2px solid #4b3826;padding-top:12px;font-size:16px}.horoscope-sheet{max-width:920px;margin:0 auto}.horoscope-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:25px 0}.zodiac-card{border:1px solid #694b2d;padding:16px;min-height:205px;background:rgba(255,250,228,.45)}.zodiac-glyph{font-size:38px}.zodiac-card h2{font-size:22px;margin:7px 0;border-bottom:1px solid #7b5c3a;padding-bottom:8px}.zodiac-card p{font-size:15px;line-height:1.5}.paper-page :is(a,button,select):focus-visible{outline:3px solid #ad5d24;outline-offset:3px}
-@media(max-width:950px){.news-wrap{width:min(100% - 24px,1120px)}.site-header .desktop-nav{gap:12px}.site-header .desktop-nav a{font-size:10px}}
-@media(max-width:760px){.news-wrap{padding:36px 0 65px}.paper-page{padding:21px 16px;min-height:unset;outline-offset:-6px}.reader-toolbar{display:grid;grid-template-columns:1fr 1fr;gap:8px}.reader-toolbar .page-chooser{grid-column:1/-1;grid-row:1;justify-content:center}.reader-toolbar .reader-btn{width:100%}.reader-hint{grid-column:1/-1;text-align:center;grid-row:2}.reader-bottom .reader-btn{grid-row:1}.paper-meta{font-size:9px}.front-ticker{grid-template-columns:1fr}.front-ticker>div{border:0;border-bottom:1px solid #715c42;padding:10px 0}.front-lead,.news-two-col,.puzzles-paper-grid,.final-teasers{grid-template-columns:1fr}.article-columns{columns:1}.front-portrait{min-height:160px}.portrait-symbol{font-size:45px}.paper-bottom-stories{grid-template-columns:1fr}.paper-bottom-stories>div{border-right:0;border-bottom:1px solid #654a30;padding:12px 0}.paper-bottom-stories>div:last-child{border:0}.ad-grid{grid-template-columns:1fr}.paper-ad{min-height:220px}.zodiac-preview{grid-template-columns:repeat(3,1fr)}.horoscope-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.zodiac-card{min-height:190px}.stars-ornament{font-size:25px}.paper-footer{font-size:9px}}
-@media(max-width:430px){.masthead-name{font-size:45px}.paper-meta span:nth-child(2){display:none}.zodiac-preview{grid-template-columns:repeat(2,1fr)}.horoscope-grid{grid-template-columns:1fr}.zodiac-card{min-height:unset}.reader-btn{font-size:12px;padding:10px 7px}.paper-page{padding:18px 13px}.news-intro h1{font-size:37px}}
-@media(prefers-reduced-motion:reduce){.paper-reader{scroll-behavior:auto}}
+.news-wrap {
+  padding: 48px 0 95px;
+  max-width: 1120px;
+}
+.news-intro {
+  text-align: center;
+  margin: 0 auto 28px;
+  max-width: 760px;
+}
+.news-intro h1 {
+  font-family: "Special Elite", Georgia, serif;
+  font-size: clamp(36px, 6vw, 66px);
+  font-weight: 400;
+  margin: 14px 0;
+}
+.news-intro p {
+  color: var(--muted, #aebbb0);
+  line-height: 1.7;
+}
+.reader-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  max-width: 920px;
+  margin: 18px auto;
+}
+.reader-btn,
+.page-chooser select {
+  background: #1b2926;
+  border: 1px solid #ad9360;
+  color: #f7eed9;
+  border-radius: 4px;
+  padding: 12px 15px;
+  font: 600 13px "DM Sans", sans-serif;
+  cursor: pointer;
+  min-height: 44px;
+}
+.reader-btn:hover:not(:disabled),
+.reader-btn:focus-visible {
+  background: #2d453d;
+}
+.reader-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.page-chooser {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #d7b676;
+  font: 600 12px "DM Sans", sans-serif;
+}
+.page-chooser select {
+  max-width: 195px;
+}
+.reader-count {
+  text-align: center;
+  color: #d7b676;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  margin: 5px 0 16px;
+}
+.reader-hint {
+  font-size: 12px;
+  color: #aebbb0;
+}
+.paper-reader {
+  max-width: 920px;
+  margin: 0 auto;
+  touch-action: pan-y;
+}
+.paper-page {
+  --ink: #261c14;
+  --paper: #f3e4c8;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: var(--paper);
+  background-image: radial-gradient(
+      circle at 5% 8%,
+      rgba(128, 76, 36, 0.13),
+      transparent 28%
+    ),
+    radial-gradient(circle at 89% 92%, rgba(116, 80, 36, 0.15), transparent 32%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(84, 61, 31, 0.018) 0 1px,
+      transparent 1px 5px
+    );
+  border: 2px solid #b99d6d;
+  outline: 1px solid #6d5337;
+  outline-offset: -10px;
+  box-shadow: 0 12px 45px #0008;
+  padding: clamp(18px, 3.4vw, 37px);
+  min-height: 700px;
+  overflow-wrap: anywhere;
+}
+.paper-page[hidden] {
+  display: none !important;
+}
+.paper-page * {
+  box-sizing: border-box;
+}
+.paper-page p {
+  line-height: 1.45;
+}
+.paper-page a {
+  color: #442f1b;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.paper-page button {
+  font: inherit;
+}
+.paper-masthead {
+  text-align: center;
+}
+.masthead-kicker {
+  font: 700 11px "DM Sans", sans-serif;
+  letter-spacing: 0.23em;
+  margin: 0 0 4px;
+}
+.masthead-name {
+  font-family: "UnifrakturCook", Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(47px, 9vw, 100px);
+  line-height: 1.03;
+  letter-spacing: -0.04em;
+  white-space: normal;
+}
+.edition-band {
+  font-size: clamp(19px, 3.7vw, 33px);
+  font-weight: bold;
+  font-style: italic;
+  border-top: 5px double #2e241a;
+  border-bottom: 5px double #2e241a;
+  background: rgba(72, 48, 31, 0.1);
+  padding: 5px;
+  margin-top: 10px;
+}
+.paper-meta,
+.inner-paper-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: bold;
+  border-bottom: 2px solid #35291d;
+  padding: 10px 0 7px;
+}
+.front-ticker {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-bottom: 3px double #35291d;
+  gap: 0;
+}
+.front-ticker > div {
+  padding: 15px 12px;
+  border-right: 1px solid #5d4a36;
+}
+.front-ticker > div:last-child {
+  border: 0;
+}
+.front-ticker small,
+.paper-bottom-stories small,
+.article-card small,
+.article-label,
+.ad-caption,
+.puzzle-index {
+  display: block;
+  font: 700 10px "DM Sans", sans-serif;
+  letter-spacing: 0.12em;
+  color: #755b40;
+}
+.front-ticker strong {
+  display: block;
+  font-size: clamp(16px, 2.2vw, 22px);
+  line-height: 1.05;
+  margin: 7px 0;
+}
+.front-ticker span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.3;
+}
+.front-lead {
+  display: grid;
+  grid-template-columns: 1.4fr 0.75fr;
+  gap: 14px;
+  border-bottom: 3px double #35291d;
+  padding: 20px 0;
+}
+.headline {
+  font-size: clamp(27px, 5vw, 45px);
+  line-height: 1.02;
+  margin: 9px 0;
+}
+.headline.jumbo {
+  text-transform: uppercase;
+  font-size: clamp(37px, 5.5vw, 60px);
+  letter-spacing: -0.04em;
+}
+.deck {
+  font-size: clamp(17px, 2.5vw, 23px);
+  font-style: italic;
+  font-weight: 700;
+  margin: 8px 0 13px;
+}
+.article-columns {
+  columns: 2;
+  column-gap: 16px;
+  font-size: 14px;
+}
+.article-columns p {
+  margin: 0 0 9px;
+}
+.front-portrait {
+  min-height: 290px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: 3px double #4e3a26;
+  padding: 12px;
+  background: repeating-linear-gradient(135deg, #cab28c 0 3px, #ead9b8 3px 7px);
+  gap: 10px;
+}
+.portrait-symbol {
+  font-size: 80px;
+  line-height: 1;
+}
+.front-portrait strong {
+  font-size: clamp(19px, 3vw, 29px);
+  font-style: italic;
+}
+.front-portrait span:not(.portrait-symbol) {
+  font: 700 11px "DM Sans", sans-serif;
+  letter-spacing: 0.13em;
+}
+.front-portrait small {
+  font-size: 12px;
+}
+.paper-link {
+  background: none;
+  color: #4a2e1b;
+  border: 0;
+  padding: 7px 0;
+  font-size: 13px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: bold;
+}
+.paper-link:hover {
+  text-decoration-thickness: 2px;
+}
+.paper-bottom-stories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+}
+.paper-bottom-stories > div {
+  border-right: 1px solid #513c2a;
+  padding: 16px 13px 4px;
+}
+.paper-bottom-stories > div:first-child {
+  padding-left: 0;
+}
+.paper-bottom-stories > div:last-child {
+  padding-right: 0;
+  border: 0;
+}
+.paper-bottom-stories h3 {
+  line-height: 1.1;
+  font-size: 21px;
+  margin: 8px 0;
+}
+.paper-bottom-stories p {
+  font-size: 13px;
+}
+.paper-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 4px double #312317;
+  padding-top: 11px;
+  margin-top: 27px;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+.section-headline {
+  font-size: clamp(38px, 6vw, 62px);
+  margin: 23px 0 4px;
+  line-height: 1.04;
+  letter-spacing: -0.04em;
+}
+.paper-subhead {
+  font-size: clamp(18px, 2.5vw, 25px);
+  font-style: italic;
+  border-bottom: 3px double #3c2c1e;
+  padding-bottom: 15px;
+  margin: 0 0 23px;
+}
+.news-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 19px;
+}
+.news-stack {
+  display: grid;
+  gap: 14px;
+}
+.article-card {
+  border-top: 3px solid #4e3925;
+  padding: 11px 0;
+}
+.article-card h3 {
+  font-size: clamp(24px, 3vw, 35px);
+  line-height: 1.08;
+  margin: 9px 0;
+}
+.article-card p {
+  font-size: 16px;
+  margin: 9px 0;
+}
+.engraving {
+  display: grid;
+  place-items: center;
+  font-size: 115px;
+  background: repeating-linear-gradient(45deg, #d5bd98 0 2px, #f0dfc0 2px 6px);
+  border: 2px solid #63513a;
+  margin: 12px 0;
+  min-height: 190px;
+}
+.editor-note {
+  font-size: 12px;
+  font-style: italic;
+  border-top: 1px solid #6d5639;
+  padding-top: 10px;
+  margin-top: 20px;
+}
+.ad-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.paper-ad {
+  border: 3px double #54402e;
+  padding: 22px 18px;
+  min-height: 265px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 246, 220, 0.4);
+}
+.paper-ad h3 {
+  font-size: clamp(29px, 4vw, 43px);
+  margin: 8px 0;
+  line-height: 1.05;
+}
+.paper-ad p {
+  font-size: 16px;
+}
+.paper-ad .ad-offer {
+  display: block;
+  font-size: clamp(21px, 3vw, 33px);
+}
+.ad-ornament {
+  font-size: 39px;
+  color: #695036;
+}
+.ad-rule {
+  border-top: 1px solid #443020;
+  padding-top: 10px;
+  width: 70%;
+  letter-spacing: 0.2em;
+  font-size: 11px;
+}
+.ad-quote {
+  font-size: clamp(20px, 2.5vw, 27px) !important;
+  font-style: italic;
+}
+.puzzles-paper-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.puzzle-paper-card {
+  border: 3px double #54402e;
+  padding: 24px;
+  text-align: center;
+  background: rgba(255, 247, 224, 0.5);
+}
+.puzzle-paper-card h3 {
+  font-size: clamp(29px, 4vw, 41px);
+  margin: 12px 0;
+}
+.puzzle-paper-card p {
+  font-size: 17px;
+}
+.puzzle-icon {
+  font-size: 75px;
+  line-height: 1.2;
+}
+.paper-cta {
+  display: inline-block !important;
+  background: #23352d !important;
+  color: #fff1d4 !important;
+  text-decoration: none !important;
+  border: 1px solid #6c5534;
+  padding: 13px 18px;
+  min-height: 44px;
+  font: 700 13px "DM Sans", sans-serif;
+  letter-spacing: 0.04em;
+  margin: 12px 0 3px;
+}
+.paper-cta:hover,
+.paper-cta:focus-visible {
+  background: #3e584a !important;
+}
+.paper-notice {
+  margin-top: 25px;
+  border: 1px solid #4a3622;
+  padding: 16px;
+  text-align: center;
+}
+.paper-notice p {
+  margin: 6px 0;
+}
+.stars-ornament {
+  text-align: center;
+  font-size: 47px;
+  letter-spacing: 0.3em;
+  color: #685238;
+  margin: 35px 0;
+}
+.zodiac-preview {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.zodiac-preview div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 105px;
+  border: 1px solid #8c7150;
+  background: rgba(255, 247, 224, 0.5);
+}
+.zodiac-preview span {
+  font-size: 40px;
+}
+.zodiac-preview strong {
+  font-size: 17px;
+}
+.horoscope-feature {
+  text-align: center;
+  margin: 35px auto 12px;
+  border-top: 4px double #543d2a;
+  padding: 26px 12px;
+}
+.horoscope-feature h3 {
+  font-size: clamp(30px, 5vw, 49px);
+  margin: 0;
+  font-style: italic;
+}
+.horoscope-feature p {
+  font-size: 22px;
+  font-style: italic;
+}
+.heist-feature {
+  text-align: center;
+  padding: 27px;
+  border: 3px double #61462b;
+  background: rgba(255, 249, 228, 0.3);
+}
+.heist-seal {
+  font-size: 70px;
+}
+.heist-feature h3 {
+  font-size: clamp(32px, 5vw, 53px);
+  line-height: 1.1;
+  margin: 15px 0;
+}
+.heist-feature p {
+  font-size: 19px;
+  max-width: 580px;
+  margin: 15px auto;
+}
+.final-teasers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 20px;
+}
+.final-teasers p {
+  border-top: 2px solid #4b3826;
+  padding-top: 12px;
+  font-size: 16px;
+}
+.horoscope-sheet {
+  max-width: 920px;
+  margin: 0 auto;
+}
+.horoscope-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 25px 0;
+}
+.zodiac-card {
+  border: 1px solid #694b2d;
+  padding: 16px;
+  min-height: 205px;
+  background: rgba(255, 250, 228, 0.45);
+}
+.zodiac-glyph {
+  font-size: 38px;
+}
+.zodiac-card h2 {
+  font-size: 22px;
+  margin: 7px 0;
+  border-bottom: 1px solid #7b5c3a;
+  padding-bottom: 8px;
+}
+.zodiac-card p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+.paper-page :is(a, button, select):focus-visible {
+  outline: 3px solid #ad5d24;
+  outline-offset: 3px;
+}
+@media (max-width: 950px) {
+  .news-wrap {
+    width: min(100% - 24px, 1120px);
+  }
+  .site-header .desktop-nav {
+    gap: 12px;
+  }
+  .site-header .desktop-nav a {
+    font-size: 10px;
+  }
+}
+@media (max-width: 760px) {
+  .news-wrap {
+    padding: 36px 0 65px;
+  }
+  .paper-page {
+    padding: 21px 16px;
+    min-height: unset;
+    outline-offset: -6px;
+  }
+  .reader-toolbar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .reader-toolbar .page-chooser {
+    grid-column: 1/-1;
+    grid-row: 1;
+    justify-content: center;
+  }
+  .reader-toolbar .reader-btn {
+    width: 100%;
+  }
+  .reader-hint {
+    grid-column: 1/-1;
+    text-align: center;
+    grid-row: 2;
+  }
+  .reader-bottom .reader-btn {
+    grid-row: 1;
+  }
+  .paper-meta {
+    font-size: 9px;
+  }
+  .front-ticker {
+    grid-template-columns: 1fr;
+  }
+  .front-ticker > div {
+    border: 0;
+    border-bottom: 1px solid #715c42;
+    padding: 10px 0;
+  }
+  .front-lead,
+  .news-two-col,
+  .puzzles-paper-grid,
+  .final-teasers {
+    grid-template-columns: 1fr;
+  }
+  .article-columns {
+    columns: 1;
+  }
+  .front-portrait {
+    min-height: 160px;
+  }
+  .portrait-symbol {
+    font-size: 45px;
+  }
+  .paper-bottom-stories {
+    grid-template-columns: 1fr;
+  }
+  .paper-bottom-stories > div {
+    border-right: 0;
+    border-bottom: 1px solid #654a30;
+    padding: 12px 0;
+  }
+  .paper-bottom-stories > div:last-child {
+    border: 0;
+  }
+  .ad-grid {
+    grid-template-columns: 1fr;
+  }
+  .paper-ad {
+    min-height: 220px;
+  }
+  .zodiac-preview {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .horoscope-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .zodiac-card {
+    min-height: 190px;
+  }
+  .stars-ornament {
+    font-size: 25px;
+  }
+  .paper-footer {
+    font-size: 9px;
+  }
+}
+@media (max-width: 430px) {
+  .masthead-name {
+    font-size: 45px;
+  }
+  .paper-meta span:nth-child(2) {
+    display: none;
+  }
+  .zodiac-preview {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .horoscope-grid {
+    grid-template-columns: 1fr;
+  }
+  .zodiac-card {
+    min-height: unset;
+  }
+  .reader-btn {
+    font-size: 12px;
+    padding: 10px 7px;
+  }
+  .paper-page {
+    padding: 18px 13px;
+  }
+  .news-intro h1 {
+    font-size: 37px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .paper-reader {
+    scroll-behavior: auto;
+  }
+}
 
 /* All twelve horoscopes are printed inside page 5 of the newspaper. */
-.horoscope-lead { text-align:center; font-style:italic; font-size:18px; margin:2px 0 18px; }
-.horoscope-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
-.zodiac-card { min-width:0; }
-@media (max-width:760px) { .horoscope-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-@media (max-width:430px) { .horoscope-grid { grid-template-columns:1fr; } }
-
-
-/* ================================================
-   MOBILE NEWSPAPER READER / COMPACT EDITION
-   Overrides existing mobile newspaper rules only.
-   Keep original content and the desktop newspaper.
-   ================================================ */
-.mobile-page-turn { display:none; }
-@media (max-width: 760px) {
-  /* Leave room for the fixed page-turn bar at the bottom. */
-  .news-wrap { padding-top:22px; padding-bottom:100px; }
-  .news-intro { margin-bottom:14px; }
-  .news-intro h1 { font-size:clamp(27px,8vw,37px); margin:7px 0; }
-  .news-intro p { margin:6px auto; font-size:13px; line-height:1.5; }
-  .reader-toolbar { margin:9px auto 5px; gap:6px; }
-  .reader-count { margin:5px 0 10px; }
-  .reader-hint { display:none; }
-
-  /* Retain real page proportions but eliminate empty space. */
-  .paper-page { padding:15px 13px 16px; min-height:0; }
-  .masthead-kicker { font-size:9px; }
-  .masthead-name { font-size:clamp(36px,10vw,59px); line-height:1; }
-  .edition-band { font-size:19px; border-top-width:3px; border-bottom-width:3px; padding:3px; margin-top:7px; }
-  .paper-meta, .inner-paper-head { padding:7px 0 6px; gap:5px; font-size:9px; }
-  .section-headline { font-size:clamp(31px,7vw,43px); margin:13px 0 4px; }
-  .paper-subhead { font-size:16px; margin:0 0 13px; padding-bottom:10px; }
-  .headline.jumbo { font-size:clamp(29px,7.5vw,43px); }
-  .front-lead { padding:11px 0; gap:10px; }
-  .article-columns { font-size:13px; }
-  .deck { font-size:16px; }
-  .paper-page p { line-height:1.42; }
-  .paper-footer { margin-top:17px; padding-top:8px; }
-
-  /* Headlines behave like short items in a real newspaper. */
-  .front-ticker { grid-template-columns:repeat(2,minmax(0,1fr)); }
-  .front-ticker>div { padding:9px 8px; border-right:1px solid #715c42; border-bottom:1px solid #715c42; }
-  .front-ticker>div:nth-child(even) { border-right:0; }
-  .front-ticker>div:last-child { grid-column:1/-1; border:0; }
-  .front-ticker strong { font-size:16px; margin:5px 0; }
-  .front-ticker span { font-size:12px; }
-  .front-portrait { min-height:125px; padding:9px; }
-  .front-portrait strong { font-size:18px; }
-  .paper-bottom-stories { grid-template-columns:repeat(2,minmax(0,1fr)); }
-  .paper-bottom-stories>div { border-right:1px solid #654a30; border-bottom:1px solid #654a30; padding:10px 7px; }
-  .paper-bottom-stories>div:nth-child(even) { border-right:0; }
-  .paper-bottom-stories>div:last-child { grid-column:1/-1; border:0; }
-  .paper-bottom-stories h3 { font-size:17px; }
-  .paper-bottom-stories p { font-size:12px; }
-
-  /* Two-up advertisements: compact print classifieds rather than posters. */
-  .ad-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
-  .paper-ad { padding:12px 8px; min-height:0; justify-content:flex-start; }
-  .paper-ad h3 { font-size:clamp(18px,4.7vw,26px); margin:6px 0; }
-  .paper-ad p { font-size:13px; margin:6px 0; }
-  .paper-ad .ad-offer { font-size:clamp(16px,4.5vw,24px); }
-  .ad-ornament { font-size:24px; }
-  .ad-quote { font-size:clamp(14px,3.9vw,19px)!important; }
-  .ad-rule { width:90%; font-size:9px; letter-spacing:.06em; }
-
-  /* The individual puzzle links stay large, legible tap targets. */
-  .puzzles-paper-grid { gap:10px; }
-  .puzzle-paper-card { padding:13px; }
-  .puzzle-icon { font-size:38px; }
-  .puzzle-paper-card h3 { font-size:25px; margin:6px 0; }
-  .puzzle-paper-card p { font-size:14px; }
-  .paper-notice { padding:12px; margin-top:13px; }
-
-  /* Horoscopes stay IN the newspaper, in compact two-column blocks. */
-  .horoscope-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; margin:12px 0; }
-  .zodiac-card { padding:9px; min-height:0; }
-  .zodiac-glyph { font-size:24px; }
-  .zodiac-card h2 { font-size:clamp(14px,3.8vw,18px); margin:4px 0; padding-bottom:4px; }
-  .zodiac-card p { font-size:clamp(12px,3.1vw,14px); line-height:1.4; margin:6px 0; }
-  .horoscope-lead { font-size:14px; margin:0 0 10px; }
-  .stars-ornament { font-size:19px; margin:11px 0; }
-  .horoscope-feature { margin:17px auto 7px; padding:13px 8px; }
-  .horoscope-feature h3 { font-size:25px; }
-  .horoscope-feature p { font-size:15px; }
-  .heist-feature { padding:16px 12px; }
-  .heist-seal { font-size:36px; }
-  .heist-feature h3 { font-size:31px; }
-  .heist-feature p { font-size:15px; }
-
-  /* Floating bottom navigation stays available while reading the paper. */
-  .mobile-page-turn { display:flex; position:fixed; z-index:20; bottom:max(10px,env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%); width:min(380px,calc(100% - 22px)); align-items:center; justify-content:space-between; gap:8px; padding:7px; background:#12201c; color:#f7eed9; border:1px solid #d7b676; border-radius:11px; box-shadow:0 8px 30px #000b; opacity:0; pointer-events:none; transition:opacity .15s ease; }
-  .mobile-page-turn.is-visible { opacity:1; pointer-events:auto; }
-  .mobile-page-turn button { min-height:44px; border:1px solid #786746; background:#23352d; color:#f7eed9; border-radius:6px; padding:7px 12px; font:700 13px 'DM Sans',sans-serif; cursor:pointer; }
-  .mobile-page-turn button:disabled { opacity:.4; }
-  .mobile-page-turn span { white-space:nowrap; }
-  .mobile-page-turn button:focus-visible { outline:3px solid #d7b676; outline-offset:2px; }
+.horoscope-lead {
+  text-align: center;
+  font-style: italic;
+  font-size: 18px;
+  margin: 2px 0 18px;
 }
-@media (max-width: 359px) {
-  .front-ticker, .ad-grid, .horoscope-grid { grid-template-columns:1fr; }
-  .front-ticker>div:last-child { grid-column:auto; }
-  .paper-bottom-stories { grid-template-columns:1fr; }
-  .paper-bottom-stories>div:last-child { grid-column:auto; }
-  .zodiac-card h2 { font-size:18px; }
-  .zodiac-card p { font-size:14px; }
+.horoscope-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.zodiac-card {
+  min-width: 0;
+}
+@media (max-width: 760px) {
+  .horoscope-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 430px) {
+  .horoscope-grid {
+    grid-template-columns: 1fr;
+  }
 }

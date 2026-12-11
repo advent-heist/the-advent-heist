@@ -7,8 +7,6 @@
   const next = Array.from(document.querySelectorAll('[data-next]'));
   const chooser = document.getElementById('page-select');
   const counter = document.getElementById('reader-count');
-  const mobileCounter = document.getElementById('mobile-page-count');
-  const quickNav = document.querySelector('.mobile-page-turn');
   let current = 0;
   function showPage(index, scroll = false) {
     current = Math.max(0, Math.min(pages.length - 1, index));
@@ -17,12 +15,8 @@
     next.forEach(btn => { btn.disabled = current === pages.length - 1; });
     chooser.value = String(current);
     counter.textContent = `Page ${current + 1} of ${pages.length}`;
-    if (mobileCounter) mobileCounter.textContent = `${current + 1} / ${pages.length}`;
     history.replaceState(null, '', `#page=${current + 1}`);
-    if (scroll) {
-      const top = reader.getBoundingClientRect().top + window.scrollY - (window.innerWidth <= 760 ? 90 : 18);
-      window.scrollTo({ top: Math.max(0, top), behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-    }
+    if (scroll) reader.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
   }
   previous.forEach(b => b.addEventListener('click', () => showPage(current - 1, true)));
   next.forEach(b => b.addEventListener('click', () => showPage(current + 1, true)));
@@ -42,14 +36,6 @@
     if (e.key === 'ArrowRight') showPage(current + 1);
     if (e.key === 'ArrowLeft') showPage(current - 1);
   });
-  if (quickNav && 'IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(entries => {
-      quickNav.classList.toggle('is-visible', entries[0].isIntersecting);
-    }, {threshold: 0});
-    observer.observe(reader);
-  } else if (quickNav) {
-    quickNav.classList.add('is-visible');
-  }
   const match = location.hash.match(/^#page=(\d+)$/);
   showPage(match ? Number(match[1]) - 1 : 0);
 })();
