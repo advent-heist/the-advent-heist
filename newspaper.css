@@ -12,3 +12,102 @@
 .zodiac-card { min-width:0; }
 @media (max-width:760px) { .horoscope-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:430px) { .horoscope-grid { grid-template-columns:1fr; } }
+
+
+/* ================================================
+   MOBILE NEWSPAPER READER / COMPACT EDITION
+   Overrides existing mobile newspaper rules only.
+   Keep original content and the desktop newspaper.
+   ================================================ */
+.mobile-page-turn { display:none; }
+@media (max-width: 760px) {
+  /* Leave room for the fixed page-turn bar at the bottom. */
+  .news-wrap { padding-top:22px; padding-bottom:100px; }
+  .news-intro { margin-bottom:14px; }
+  .news-intro h1 { font-size:clamp(27px,8vw,37px); margin:7px 0; }
+  .news-intro p { margin:6px auto; font-size:13px; line-height:1.5; }
+  .reader-toolbar { margin:9px auto 5px; gap:6px; }
+  .reader-count { margin:5px 0 10px; }
+  .reader-hint { display:none; }
+
+  /* Retain real page proportions but eliminate empty space. */
+  .paper-page { padding:15px 13px 16px; min-height:0; }
+  .masthead-kicker { font-size:9px; }
+  .masthead-name { font-size:clamp(36px,10vw,59px); line-height:1; }
+  .edition-band { font-size:19px; border-top-width:3px; border-bottom-width:3px; padding:3px; margin-top:7px; }
+  .paper-meta, .inner-paper-head { padding:7px 0 6px; gap:5px; font-size:9px; }
+  .section-headline { font-size:clamp(31px,7vw,43px); margin:13px 0 4px; }
+  .paper-subhead { font-size:16px; margin:0 0 13px; padding-bottom:10px; }
+  .headline.jumbo { font-size:clamp(29px,7.5vw,43px); }
+  .front-lead { padding:11px 0; gap:10px; }
+  .article-columns { font-size:13px; }
+  .deck { font-size:16px; }
+  .paper-page p { line-height:1.42; }
+  .paper-footer { margin-top:17px; padding-top:8px; }
+
+  /* Headlines behave like short items in a real newspaper. */
+  .front-ticker { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .front-ticker>div { padding:9px 8px; border-right:1px solid #715c42; border-bottom:1px solid #715c42; }
+  .front-ticker>div:nth-child(even) { border-right:0; }
+  .front-ticker>div:last-child { grid-column:1/-1; border:0; }
+  .front-ticker strong { font-size:16px; margin:5px 0; }
+  .front-ticker span { font-size:12px; }
+  .front-portrait { min-height:125px; padding:9px; }
+  .front-portrait strong { font-size:18px; }
+  .paper-bottom-stories { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .paper-bottom-stories>div { border-right:1px solid #654a30; border-bottom:1px solid #654a30; padding:10px 7px; }
+  .paper-bottom-stories>div:nth-child(even) { border-right:0; }
+  .paper-bottom-stories>div:last-child { grid-column:1/-1; border:0; }
+  .paper-bottom-stories h3 { font-size:17px; }
+  .paper-bottom-stories p { font-size:12px; }
+
+  /* Two-up advertisements: compact print classifieds rather than posters. */
+  .ad-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .paper-ad { padding:12px 8px; min-height:0; justify-content:flex-start; }
+  .paper-ad h3 { font-size:clamp(18px,4.7vw,26px); margin:6px 0; }
+  .paper-ad p { font-size:13px; margin:6px 0; }
+  .paper-ad .ad-offer { font-size:clamp(16px,4.5vw,24px); }
+  .ad-ornament { font-size:24px; }
+  .ad-quote { font-size:clamp(14px,3.9vw,19px)!important; }
+  .ad-rule { width:90%; font-size:9px; letter-spacing:.06em; }
+
+  /* The individual puzzle links stay large, legible tap targets. */
+  .puzzles-paper-grid { gap:10px; }
+  .puzzle-paper-card { padding:13px; }
+  .puzzle-icon { font-size:38px; }
+  .puzzle-paper-card h3 { font-size:25px; margin:6px 0; }
+  .puzzle-paper-card p { font-size:14px; }
+  .paper-notice { padding:12px; margin-top:13px; }
+
+  /* Horoscopes stay IN the newspaper, in compact two-column blocks. */
+  .horoscope-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; margin:12px 0; }
+  .zodiac-card { padding:9px; min-height:0; }
+  .zodiac-glyph { font-size:24px; }
+  .zodiac-card h2 { font-size:clamp(14px,3.8vw,18px); margin:4px 0; padding-bottom:4px; }
+  .zodiac-card p { font-size:clamp(12px,3.1vw,14px); line-height:1.4; margin:6px 0; }
+  .horoscope-lead { font-size:14px; margin:0 0 10px; }
+  .stars-ornament { font-size:19px; margin:11px 0; }
+  .horoscope-feature { margin:17px auto 7px; padding:13px 8px; }
+  .horoscope-feature h3 { font-size:25px; }
+  .horoscope-feature p { font-size:15px; }
+  .heist-feature { padding:16px 12px; }
+  .heist-seal { font-size:36px; }
+  .heist-feature h3 { font-size:31px; }
+  .heist-feature p { font-size:15px; }
+
+  /* Floating bottom navigation stays available while reading the paper. */
+  .mobile-page-turn { display:flex; position:fixed; z-index:20; bottom:max(10px,env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%); width:min(380px,calc(100% - 22px)); align-items:center; justify-content:space-between; gap:8px; padding:7px; background:#12201c; color:#f7eed9; border:1px solid #d7b676; border-radius:11px; box-shadow:0 8px 30px #000b; opacity:0; pointer-events:none; transition:opacity .15s ease; }
+  .mobile-page-turn.is-visible { opacity:1; pointer-events:auto; }
+  .mobile-page-turn button { min-height:44px; border:1px solid #786746; background:#23352d; color:#f7eed9; border-radius:6px; padding:7px 12px; font:700 13px 'DM Sans',sans-serif; cursor:pointer; }
+  .mobile-page-turn button:disabled { opacity:.4; }
+  .mobile-page-turn span { white-space:nowrap; }
+  .mobile-page-turn button:focus-visible { outline:3px solid #d7b676; outline-offset:2px; }
+}
+@media (max-width: 359px) {
+  .front-ticker, .ad-grid, .horoscope-grid { grid-template-columns:1fr; }
+  .front-ticker>div:last-child { grid-column:auto; }
+  .paper-bottom-stories { grid-template-columns:1fr; }
+  .paper-bottom-stories>div:last-child { grid-column:auto; }
+  .zodiac-card h2 { font-size:18px; }
+  .zodiac-card p { font-size:14px; }
+}

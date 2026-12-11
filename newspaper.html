@@ -1,159 +1,519 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#0d1414" />
-  <title>The Town Citizen | The Advent Heist</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="newspaper.css" />
-  <script src="newspaper.js" defer></script>
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="logo" href="index.html"><span class="logo-icon">✦</span> THE ADVENT HEIST</a>
-      <nav class="desktop-nav" aria-label="Main navigation">
-        <a href="index.html">HOME</a><a href="instructions.html">INSTRUCTIONS</a>
-        <a href="puzzle1.html">PUZZLE 01</a><a href="puzzle2.html">PUZZLE 02</a>
-        <a class="active" aria-current="page" href="newspaper.html">NEWSPAPER</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0d1414" />
+    <title>The Town Citizen | The Advent Heist</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="newspaper.css" />
+    <script src="newspaper.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="logo" href="index.html"
+          ><span class="logo-icon">✦</span> THE ADVENT HEIST</a
+        >
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="index.html">HOME</a
+          ><a href="instructions.html">INSTRUCTIONS</a>
+          <a href="puzzle1.html">PUZZLE 01</a
+          ><a href="puzzle2.html">PUZZLE 02</a>
+          <a class="active" aria-current="page" href="newspaper.html"
+            >NEWSPAPER</a
+          >
+        </nav>
+        <button
+          class="mobile-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html">Home</a
+        ><a href="instructions.html">Instructions</a>
+        <a href="puzzle1.html">Puzzle 01</a><a href="puzzle2.html">Puzzle 02</a>
+        <a href="newspaper.html" aria-current="page">Newspaper</a>
       </nav>
-      <button class="mobile-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    </div>
-    <nav class="mobile-nav" aria-label="Mobile navigation">
-      <a href="index.html">Home</a><a href="instructions.html">Instructions</a>
-      <a href="puzzle1.html">Puzzle 01</a><a href="puzzle2.html">Puzzle 02</a>
-      <a href="newspaper.html" aria-current="page">Newspaper</a>
-    </nav>
-  </header>
+    </header>
 
-  <main class="shell news-wrap">
-    <div class="news-intro">
-      <span class="eyebrow">A SPECIAL CHRISTMAS EDITION</span>
-      <h1>THE TOWN CITIZEN</h1>
-      <p>News, rumours, notices and puzzles from around town. Turn the pages — you never know what you'll discover.</p>
-    </div>
-    <div class="reader-toolbar" aria-label="Newspaper reader controls">
-      <button class="reader-btn" type="button" data-prev>← Previous page</button>
-      <label class="page-chooser">Jump to page <select id="page-select" aria-label="Jump to newspaper page">
-        <option value="0">1 · Front page</option><option value="1">2 · Town news</option>
-        <option value="2">3 · Classifieds</option><option value="3">4 · Puzzle page</option>
-        <option value="4">5 · Horoscopes</option><option value="5">6 · The Heist</option>
-      </select></label>
-      <button class="reader-btn" type="button" data-next>Next page →</button>
-    </div>
-    <p class="reader-count" id="reader-count" aria-live="polite">Page 1 of 6</p>
-    <div id="paper-pages" class="paper-reader" aria-label="The Town Citizen newspaper. Swipe left or right to turn pages.">
-
-      <article class="paper-page" data-page="0" aria-label="Page 1: Front page">
-        <header class="paper-masthead">
-          <p class="masthead-kicker">THE VOICE OF THE TOWN</p>
-          <div class="masthead-name">The Town Citizen</div>
-          <div class="edition-band">Christmas Edition</div>
-          <div class="paper-meta"><span>Vol. 72 · No. 3587</span><span>THE FESTIVE EDITION</span><span>Page 1</span></div>
-        </header>
-        <div class="front-ticker">
-          <div><small>LOCAL NEWS</small><strong>Fawlty Mansion Under Refurb!</strong><span>Plans for a grand Christmas reopening · Page 2</span></div>
-          <div><small>SHOPPING</small><strong>3 Weiss Men</strong><span>25% off gems · Page 3</span></div>
-          <div><small>TRAVEL</small><strong>Bouyonce Cruises</strong><span>What happens on the ship stays on the ship · Page 3</span></div>
-        </div>
-        <div class="front-lead">
-          <section>
-            <p class="article-label">CHRISTMAS IN TOWN</p>
-            <h2 class="headline jumbo">Christmas Joy Sweeps the Town!</h2>
-            <p class="deck">Lights, laughter and festive cheer for all</p>
-            <div class="article-columns">
-              <p>The town is in full festive spirit this Christmas, with streets aglow, shops busier than ever and hearts filled with goodwill.</p>
-              <p>Mayor Goodwill said: “Christmas is about community, busier than a little bit of magic.”</p>
+    <main class="shell news-wrap">
+      <div class="news-intro">
+        <span class="eyebrow">A SPECIAL CHRISTMAS EDITION</span>
+        <h1>THE TOWN CITIZEN</h1>
+        <p>
+          News, rumours, notices and puzzles from around town. Turn the pages —
+          you never know what you'll discover.
+        </p>
+      </div>
+      <div class="reader-toolbar" aria-label="Newspaper reader controls">
+        <button class="reader-btn" type="button" data-prev>
+          ← Previous page
+        </button>
+        <label class="page-chooser"
+          >Jump to page
+          <select id="page-select" aria-label="Jump to newspaper page">
+            <option value="0">1 · Front page</option>
+            <option value="1">2 · Town news</option>
+            <option value="2">3 · Classifieds</option>
+            <option value="3">4 · Puzzle page</option>
+            <option value="4">5 · Horoscopes</option>
+            <option value="5">6 · The Heist</option>
+          </select></label
+        >
+        <button class="reader-btn" type="button" data-next>Next page →</button>
+      </div>
+      <p class="reader-count" id="reader-count" aria-live="polite">
+        Page 1 of 6
+      </p>
+      <div
+        id="paper-pages"
+        class="paper-reader"
+        aria-label="The Town Citizen newspaper. Swipe left or right to turn pages."
+      >
+        <article
+          class="paper-page"
+          data-page="0"
+          aria-label="Page 1: Front page"
+        >
+          <header class="paper-masthead">
+            <p class="masthead-kicker">THE VOICE OF THE TOWN</p>
+            <div class="masthead-name">The Town Citizen</div>
+            <div class="edition-band">Christmas Edition</div>
+            <div class="paper-meta">
+              <span>Vol. 72 · No. 3587</span><span>THE FESTIVE EDITION</span
+              ><span>Page 1</span>
             </div>
-            <button class="paper-link" type="button" data-goto="1">Read more town news →</button>
-          </section>
-          <aside class="front-portrait"><span class="portrait-symbol" aria-hidden="true">✶</span><span>SEASON'S GREETINGS</span><strong>Christmas in the Town</strong><small>Special holiday coverage</small></aside>
-        </div>
-        <div class="paper-bottom-stories">
-          <div><small>VAULT WATCH</small><h3>Noor-I-Koh Diamond Safe in Carbon Copy Vault</h3><p>The legendary diamond remains secure at the Carbon Copy Bank.</p><button class="paper-link" type="button" data-goto="1">Page 2 →</button></div>
-          <div><small>BREAKING NEWS</small><h3>Vincent Luciano Spotted at Stansted!</h3><p>Escapee on the run — do not approach.</p><button class="paper-link" type="button" data-goto="1">Page 2 →</button></div>
-          <div><small>READER'S CORNER</small><h3>Nonograms &amp; Tricirca</h3><p>Test your mind this Christmas!</p><button class="paper-link" type="button" data-goto="3">Puzzle page →</button></div>
-        </div>
-        <footer class="paper-footer"><span>THE TOWN CITIZEN · CHRISTMAS EDITION</span><span>1</span></footer>
-      </article>
-
-      <article class="paper-page" data-page="1" aria-label="Page 2: Town news" hidden>
-        <header class="inner-paper-head"><span>THE TOWN CITIZEN</span><span>LOCAL NEWS</span><span>PAGE 2</span></header>
-        <h2 class="section-headline">Around the Town</h2><p class="paper-subhead">The latest headlines from the Christmas edition</p>
-        <div class="news-two-col">
-          <section class="article-card featured"><small>RESTORATION WATCH</small><h3>Fawlty Mansion Under Refurb!</h3><p class="deck">Plans for a grand Christmas reopening</p><div class="engraving" aria-hidden="true">⌂</div><p>Restoration work is in progress to bring this historic building back to its former glory.</p><p><em>Thank you for your patience.</em></p></section>
-          <div class="news-stack">
-            <section class="article-card"><small>EXCLUSIVE</small><h3>Noor-I-Koh Diamond Safe in Carbon Copy Vault</h3><p>The legendary diamond remains secure at the Carbon Copy Bank, adding a touch of sparkle to the season.</p></section>
-            <section class="article-card"><small>BREAKING NEWS</small><h3>Vincent Luciano Spotted at Stansted!</h3><p><strong>Escapee on the run — do not approach.</strong></p><p>Last seen at Stansted Airport.</p></section>
+          </header>
+          <div class="front-ticker">
+            <div>
+              <small>LOCAL NEWS</small
+              ><strong>Fawlty Mansion Under Refurb!</strong
+              ><span>Plans for a grand Christmas reopening · Page 2</span>
+            </div>
+            <div>
+              <small>SHOPPING</small><strong>3 Weiss Men</strong
+              ><span>25% off gems · Page 3</span>
+            </div>
+            <div>
+              <small>TRAVEL</small><strong>Bouyonce Cruises</strong
+              ><span>What happens on the ship stays on the ship · Page 3</span>
+            </div>
           </div>
-        </div>
-        <p class="editor-note">Editor's note: These are the details supplied for the newspaper. Additional story text can be added later without changing the layout.</p>
-        <footer class="paper-footer"><span>THE VOICE OF THE TOWN</span><span>2</span></footer>
-      </article>
+          <div class="front-lead">
+            <section>
+              <p class="article-label">CHRISTMAS IN TOWN</p>
+              <h2 class="headline jumbo">Christmas Joy Sweeps the Town!</h2>
+              <p class="deck">Lights, laughter and festive cheer for all</p>
+              <div class="article-columns">
+                <p>
+                  The town is in full festive spirit this Christmas, with
+                  streets aglow, shops busier than ever and hearts filled with
+                  goodwill.
+                </p>
+                <p>
+                  Mayor Goodwill said: “Christmas is about community, busier
+                  than a little bit of magic.”
+                </p>
+              </div>
+              <button class="paper-link" type="button" data-goto="1">
+                Read more town news →
+              </button>
+            </section>
+            <aside class="front-portrait">
+              <span class="portrait-symbol" aria-hidden="true">✶</span
+              ><span>SEASON'S GREETINGS</span
+              ><strong>Christmas in the Town</strong
+              ><small>Special holiday coverage</small>
+            </aside>
+          </div>
+          <div class="paper-bottom-stories">
+            <div>
+              <small>VAULT WATCH</small>
+              <h3>Noor-I-Koh Diamond Safe in Carbon Copy Vault</h3>
+              <p>
+                The legendary diamond remains secure at the Carbon Copy Bank.
+              </p>
+              <button class="paper-link" type="button" data-goto="1">
+                Page 2 →
+              </button>
+            </div>
+            <div>
+              <small>BREAKING NEWS</small>
+              <h3>Vincent Luciano Spotted at Stansted!</h3>
+              <p>Escapee on the run — do not approach.</p>
+              <button class="paper-link" type="button" data-goto="1">
+                Page 2 →
+              </button>
+            </div>
+            <div>
+              <small>READER'S CORNER</small>
+              <h3>Nonograms &amp; Tricirca</h3>
+              <p>Test your mind this Christmas!</p>
+              <button class="paper-link" type="button" data-goto="3">
+                Puzzle page →
+              </button>
+            </div>
+          </div>
+          <footer class="paper-footer">
+            <span>THE TOWN CITIZEN · CHRISTMAS EDITION</span><span>1</span>
+          </footer>
+        </article>
 
-      <article class="paper-page" data-page="2" aria-label="Page 3: Advertisements and classifieds" hidden>
-        <header class="inner-paper-head"><span>THE TOWN CITIZEN</span><span>ADVERTISEMENTS &amp; NOTICES</span><span>PAGE 3</span></header>
-        <h2 class="section-headline">Town Classifieds</h2><p class="paper-subhead">Local businesses, notices and seasonal offers</p>
-        <div class="ad-grid">
-          <section class="paper-ad jewel-ad"><p class="ad-caption">ADVERTISEMENT</p><div class="ad-ornament">◆ ◆ ◆</div><h3>3 Weiss Men</h3><strong class="ad-offer">25% OFF GEMS</strong><p>A Christmas sparkle for less!</p><span class="ad-rule">JEWELLERS</span></section>
-          <section class="paper-ad cruise-ad"><p class="ad-caption">ADVERTISEMENT</p><div class="ad-ornament">⚓</div><h3>Bouyonce Cruises</h3><p class="ad-quote">“What happens on the ship stays on the ship.”</p><span class="ad-rule">CRUISES</span></section>
-          <section class="paper-ad tavern-ad"><p class="ad-caption">ADVERTISEMENT</p><div class="ad-ornament">♫</div><h3>The Tricolour Bar</h3><p class="ad-quote">Live Music &amp; Fresh Baguettes</p><strong>All December</strong></section>
-          <section class="paper-ad renovation-ad"><p class="ad-caption">TOWN NOTICE</p><div class="ad-ornament">⌂</div><h3>Fawlty Mansion</h3><strong>UNDER REFURB</strong><p>Restoration work in progress. Thank you for your patience.</p></section>
-        </div>
-        <footer class="paper-footer"><span>THE VOICE OF THE TOWN</span><span>3</span></footer>
-      </article>
+        <article
+          class="paper-page"
+          data-page="1"
+          aria-label="Page 2: Town news"
+          hidden
+        >
+          <header class="inner-paper-head">
+            <span>THE TOWN CITIZEN</span><span>LOCAL NEWS</span
+            ><span>PAGE 2</span>
+          </header>
+          <h2 class="section-headline">Around the Town</h2>
+          <p class="paper-subhead">
+            The latest headlines from the Christmas edition
+          </p>
+          <div class="news-two-col">
+            <section class="article-card featured">
+              <small>RESTORATION WATCH</small>
+              <h3>Fawlty Mansion Under Refurb!</h3>
+              <p class="deck">Plans for a grand Christmas reopening</p>
+              <div class="engraving" aria-hidden="true">⌂</div>
+              <p>
+                Restoration work is in progress to bring this historic building
+                back to its former glory.
+              </p>
+              <p><em>Thank you for your patience.</em></p>
+            </section>
+            <div class="news-stack">
+              <section class="article-card">
+                <small>EXCLUSIVE</small>
+                <h3>Noor-I-Koh Diamond Safe in Carbon Copy Vault</h3>
+                <p>
+                  The legendary diamond remains secure at the Carbon Copy Bank,
+                  adding a touch of sparkle to the season.
+                </p>
+              </section>
+              <section class="article-card">
+                <small>BREAKING NEWS</small>
+                <h3>Vincent Luciano Spotted at Stansted!</h3>
+                <p><strong>Escapee on the run — do not approach.</strong></p>
+                <p>Last seen at Stansted Airport.</p>
+              </section>
+            </div>
+          </div>
+          <p class="editor-note">
+            Editor's note: These are the details supplied for the newspaper.
+            Additional story text can be added later without changing the
+            layout.
+          </p>
+          <footer class="paper-footer">
+            <span>THE VOICE OF THE TOWN</span><span>2</span>
+          </footer>
+        </article>
 
-      <article class="paper-page" data-page="3" aria-label="Page 4: The puzzle page" hidden>
-        <header class="inner-paper-head"><span>THE TOWN CITIZEN</span><span>READER'S CORNER</span><span>PAGE 4</span></header>
-        <h2 class="section-headline">The Citizen Puzzle Page</h2><p class="paper-subhead">Test your mind this Christmas!</p>
-        <div class="puzzles-paper-grid">
-          <section class="puzzle-paper-card"><span class="puzzle-index">PUZZLE NO. 01</span><div class="puzzle-icon" aria-hidden="true">△</div><h3>Tricirca</h3><p>The centre circle of each triangle is the sum of its three corners. What are the missing values?</p><a class="paper-cta" href="puzzle1.html">Open Tricirca Puzzle ↗</a></section>
-          <section class="puzzle-paper-card"><span class="puzzle-index">PUZZLE NO. 02</span><div class="puzzle-icon" aria-hidden="true">▦</div><h3>Nonograms</h3><p>Use the number clues to reveal a hidden image. You can fill in the squares directly on the website.</p><a class="paper-cta" href="puzzle2.html">Play Nonograms ↗</a></section>
-        </div>
-        <div class="paper-notice"><strong>NOTICE TO READERS</strong><p>Both puzzles open on their own pages. Your progress in the interactive Nonogram is saved in your browser.</p></div>
-        <footer class="paper-footer"><span>NONOGRAMS &amp; TRICIRCA</span><span>4</span></footer>
-      </article>
+        <article
+          class="paper-page"
+          data-page="2"
+          aria-label="Page 3: Advertisements and classifieds"
+          hidden
+        >
+          <header class="inner-paper-head">
+            <span>THE TOWN CITIZEN</span
+            ><span>ADVERTISEMENTS &amp; NOTICES</span><span>PAGE 3</span>
+          </header>
+          <h2 class="section-headline">Town Classifieds</h2>
+          <p class="paper-subhead">
+            Local businesses, notices and seasonal offers
+          </p>
+          <div class="ad-grid">
+            <section class="paper-ad jewel-ad">
+              <p class="ad-caption">ADVERTISEMENT</p>
+              <div class="ad-ornament">◆ ◆ ◆</div>
+              <h3>3 Weiss Men</h3>
+              <strong class="ad-offer">25% OFF GEMS</strong>
+              <p>A Christmas sparkle for less!</p>
+              <span class="ad-rule">JEWELLERS</span>
+            </section>
+            <section class="paper-ad cruise-ad">
+              <p class="ad-caption">ADVERTISEMENT</p>
+              <div class="ad-ornament">⚓</div>
+              <h3>Bouyonce Cruises</h3>
+              <p class="ad-quote">
+                “What happens on the ship stays on the ship.”
+              </p>
+              <span class="ad-rule">CRUISES</span>
+            </section>
+            <section class="paper-ad tavern-ad">
+              <p class="ad-caption">ADVERTISEMENT</p>
+              <div class="ad-ornament">♫</div>
+              <h3>The Tricolour Bar</h3>
+              <p class="ad-quote">Live Music &amp; Fresh Baguettes</p>
+              <strong>All December</strong>
+            </section>
+            <section class="paper-ad renovation-ad">
+              <p class="ad-caption">TOWN NOTICE</p>
+              <div class="ad-ornament">⌂</div>
+              <h3>Fawlty Mansion</h3>
+              <strong>UNDER REFURB</strong>
+              <p>Restoration work in progress. Thank you for your patience.</p>
+            </section>
+          </div>
+          <footer class="paper-footer">
+            <span>THE VOICE OF THE TOWN</span><span>3</span>
+          </footer>
+        </article>
 
-      <article class="paper-page" data-page="4" aria-label="Page 5: Horoscopes" hidden>
-        <header class="inner-paper-head"><span>THE TOWN CITIZEN</span><span>YOUR STARS</span><span>PAGE 5</span></header>
-        <h2 class="section-headline">Horoscopes</h2>
-        <p class="paper-subhead">Your stars for this week…</p>
-        <div class="stars-ornament" aria-hidden="true">☼ ✦ ☾ ✧ ✦ ☼</div>
-        <p class="horoscope-lead">Look to the stars for this week's fortunes. Find your sign below.</p>
-    <div class="horoscope-grid">
-      <section class="zodiac-card"><span class="zodiac-glyph">♈</span><h2>1 · Aries</h2><p>A burst of energy helps you tackle new challenges. Keep your cool!</p></section>
-      <section class="zodiac-card"><span class="zodiac-glyph">♉</span><h2>2 · Taurus</h2><p>Steady progress brings rewards. Indulge in a little luxury this week!</p></section>
-      <section class="zodiac-card"><span class="zodiac-glyph">♊</span><h2>3 · Gemini</h2><p>Two minds are better than one! A great idea could land you something special.</p></section>
-      <section class="zodiac-card"><span class="zodiac-glyph">♋</span><h2>4 · Cancer</h2><p>Your intuition is spot on. Trust your gut – and maybe your heart too!</p></section>
-      <section class="zodiac-card"><span class="zodiac-glyph">♌</span><h2>5 · Leo</h2><p>Shine bright! A little self-belief will take you further than you think.</p></section>
-      <section class="zodiac-card"><span class="zodiac-glyph">♍</span><h2>6 · Virgo</h2><p>Organise, plan, and relax. You've earned a break – honest!</p></section>
-      <section class="zodiac-card"><span class="zodiac-glyph">♎</span><h2>7 · Libra</h2><p>Balance is the key. A little compromise brings harmony (and fewer rows).</p></section>
-      <section class="zodiac-card"><span class="zodiac-glyph">♏</span><h2>8 · Scorpio</h2><p>Passion's in the air! Keep your cards close and your secrets closer.</p></section>
-      <section class="zodiac-card"><span class="zodiac-glyph">♐</span><h2>9 · Sagittarius</h2><p>Adventure calls! Try something new – even if it's just a new route.</p></section>
-      <section class="zodiac-card"><span class="zodiac-glyph">♑</span><h2>10 · Capricorn</h2><p>Hard work pays off. Stay focused and don't forget to enjoy the view.</p></section>
-      <section class="zodiac-card"><span class="zodiac-glyph">♒</span><h2>11 · Aquarius</h2><p>Fresh ideas flow this week. Share your vision – with a smile.</p></section>
-      <section class="zodiac-card"><span class="zodiac-glyph">♓</span><h2>12 · Pisces</h2><p>Go with the flow. A dreamy week brings unexpected good news.</p></section>
-    </div>
-        <div class="horoscope-feature"><h3>Look to the stars...</h3><p>...and make the most of your week!</p></div>
-        <footer class="paper-footer"><span>THE TOWN CITIZEN · CHRISTMAS EDITION</span><span>5</span></footer>
-      </article>
+        <article
+          class="paper-page"
+          data-page="3"
+          aria-label="Page 4: The puzzle page"
+          hidden
+        >
+          <header class="inner-paper-head">
+            <span>THE TOWN CITIZEN</span><span>READER'S CORNER</span
+            ><span>PAGE 4</span>
+          </header>
+          <h2 class="section-headline">The Citizen Puzzle Page</h2>
+          <p class="paper-subhead">Test your mind this Christmas!</p>
+          <div class="puzzles-paper-grid">
+            <section class="puzzle-paper-card">
+              <span class="puzzle-index">PUZZLE NO. 01</span>
+              <div class="puzzle-icon" aria-hidden="true">△</div>
+              <h3>Tricirca</h3>
+              <p>
+                The centre circle of each triangle is the sum of its three
+                corners. What are the missing values?
+              </p>
+              <a class="paper-cta" href="puzzle1.html"
+                >Open Tricirca Puzzle ↗</a
+              >
+            </section>
+            <section class="puzzle-paper-card">
+              <span class="puzzle-index">PUZZLE NO. 02</span>
+              <div class="puzzle-icon" aria-hidden="true">▦</div>
+              <h3>Nonograms</h3>
+              <p>
+                Use the number clues to reveal a hidden image. You can fill in
+                the squares directly on the website.
+              </p>
+              <a class="paper-cta" href="puzzle2.html">Play Nonograms ↗</a>
+            </section>
+          </div>
+          <div class="paper-notice">
+            <strong>NOTICE TO READERS</strong>
+            <p>
+              Both puzzles open on their own pages. Your progress in the
+              interactive Nonogram is saved in your browser.
+            </p>
+          </div>
+          <footer class="paper-footer">
+            <span>NONOGRAMS &amp; TRICIRCA</span><span>4</span>
+          </footer>
+        </article>
 
-      <article class="paper-page" data-page="5" aria-label="Page 6: Advent Heist feature" hidden>
-        <header class="inner-paper-head"><span>THE TOWN CITIZEN</span><span>SPECIAL FEATURE</span><span>PAGE 6</span></header>
-        <h2 class="section-headline">The Advent Heist</h2><p class="paper-subhead">Rules of Play · Christmas Edition</p>
-        <div class="heist-feature"><span class="heist-seal" aria-hidden="true">✦</span><h3>May the Best Thief Win!</h3><p>The player with the most Diamonds at the end wins. If there's a tie, the player with the most Gold takes the prize.</p><p>Complete the challenges, keep track of your inventory, save regularly and play fairly.</p><a href="instructions.html" class="paper-cta">Read the Full Rules ↗</a></div>
-        <div class="final-teasers"><p><strong>READY FOR A CHALLENGE?</strong><br /><a href="puzzle1.html">Open Tricirca ↗</a> · <a href="puzzle2.html">Play Nonograms ↗</a></p><p><strong>STILL READING?</strong><br /><button class="paper-link" type="button" data-goto="4">Turn to the horoscopes →</button></p></div>
-        <footer class="paper-footer"><span>THE TOWN CITIZEN · CHRISTMAS EDITION</span><span>6</span></footer>
-      </article>
-    </div>
-    <div class="reader-toolbar reader-bottom" aria-label="Newspaper page navigation">
-      <button class="reader-btn" type="button" data-prev>← Previous page</button>
-      <span class="reader-hint">Swipe on mobile or use the arrows</span>
-      <button class="reader-btn" type="button" data-next>Next page →</button>
-    </div>
-  </main>
-  <footer class="footer"><div class="shell footer-inner"><span>© THE ADVENT HEIST</span><span>THE TOWN CITIZEN · CHRISTMAS EDITION</span></div></footer>
-</body>
+        <article
+          class="paper-page"
+          data-page="4"
+          aria-label="Page 5: Horoscopes"
+          hidden
+        >
+          <header class="inner-paper-head">
+            <span>THE TOWN CITIZEN</span><span>YOUR STARS</span
+            ><span>PAGE 5</span>
+          </header>
+          <h2 class="section-headline">Horoscopes</h2>
+          <p class="paper-subhead">Your stars for this week…</p>
+          <div class="stars-ornament" aria-hidden="true">☼ ✦ ☾ ✧ ✦ ☼</div>
+          <p class="horoscope-lead">
+            Look to the stars for this week's fortunes. Find your sign below.
+          </p>
+          <div class="horoscope-grid">
+            <section class="zodiac-card">
+              <span class="zodiac-glyph">♈</span>
+              <h2>1 · Aries</h2>
+              <p>
+                A burst of energy helps you tackle new challenges. Keep your
+                cool!
+              </p>
+            </section>
+            <section class="zodiac-card">
+              <span class="zodiac-glyph">♉</span>
+              <h2>2 · Taurus</h2>
+              <p>
+                Steady progress brings rewards. Indulge in a little luxury this
+                week!
+              </p>
+            </section>
+            <section class="zodiac-card">
+              <span class="zodiac-glyph">♊</span>
+              <h2>3 · Gemini</h2>
+              <p>
+                Two minds are better than one! A great idea could land you
+                something special.
+              </p>
+            </section>
+            <section class="zodiac-card">
+              <span class="zodiac-glyph">♋</span>
+              <h2>4 · Cancer</h2>
+              <p>
+                Your intuition is spot on. Trust your gut – and maybe your heart
+                too!
+              </p>
+            </section>
+            <section class="zodiac-card">
+              <span class="zodiac-glyph">♌</span>
+              <h2>5 · Leo</h2>
+              <p>
+                Shine bright! A little self-belief will take you further than
+                you think.
+              </p>
+            </section>
+            <section class="zodiac-card">
+              <span class="zodiac-glyph">♍</span>
+              <h2>6 · Virgo</h2>
+              <p>Organise, plan, and relax. You've earned a break – honest!</p>
+            </section>
+            <section class="zodiac-card">
+              <span class="zodiac-glyph">♎</span>
+              <h2>7 · Libra</h2>
+              <p>
+                Balance is the key. A little compromise brings harmony (and
+                fewer rows).
+              </p>
+            </section>
+            <section class="zodiac-card">
+              <span class="zodiac-glyph">♏</span>
+              <h2>8 · Scorpio</h2>
+              <p>
+                Passion's in the air! Keep your cards close and your secrets
+                closer.
+              </p>
+            </section>
+            <section class="zodiac-card">
+              <span class="zodiac-glyph">♐</span>
+              <h2>9 · Sagittarius</h2>
+              <p>
+                Adventure calls! Try something new – even if it's just a new
+                route.
+              </p>
+            </section>
+            <section class="zodiac-card">
+              <span class="zodiac-glyph">♑</span>
+              <h2>10 · Capricorn</h2>
+              <p>
+                Hard work pays off. Stay focused and don't forget to enjoy the
+                view.
+              </p>
+            </section>
+            <section class="zodiac-card">
+              <span class="zodiac-glyph">♒</span>
+              <h2>11 · Aquarius</h2>
+              <p>
+                Fresh ideas flow this week. Share your vision – with a smile.
+              </p>
+            </section>
+            <section class="zodiac-card">
+              <span class="zodiac-glyph">♓</span>
+              <h2>12 · Pisces</h2>
+              <p>
+                Go with the flow. A dreamy week brings unexpected good news.
+              </p>
+            </section>
+          </div>
+          <div class="horoscope-feature">
+            <h3>Look to the stars...</h3>
+            <p>...and make the most of your week!</p>
+          </div>
+          <footer class="paper-footer">
+            <span>THE TOWN CITIZEN · CHRISTMAS EDITION</span><span>5</span>
+          </footer>
+        </article>
+
+        <article
+          class="paper-page"
+          data-page="5"
+          aria-label="Page 6: Advent Heist feature"
+          hidden
+        >
+          <header class="inner-paper-head">
+            <span>THE TOWN CITIZEN</span><span>SPECIAL FEATURE</span
+            ><span>PAGE 6</span>
+          </header>
+          <h2 class="section-headline">The Advent Heist</h2>
+          <p class="paper-subhead">Rules of Play · Christmas Edition</p>
+          <div class="heist-feature">
+            <span class="heist-seal" aria-hidden="true">✦</span>
+            <h3>May the Best Thief Win!</h3>
+            <p>
+              The player with the most Diamonds at the end wins. If there's a
+              tie, the player with the most Gold takes the prize.
+            </p>
+            <p>
+              Complete the challenges, keep track of your inventory, save
+              regularly and play fairly.
+            </p>
+            <a href="instructions.html" class="paper-cta"
+              >Read the Full Rules ↗</a
+            >
+          </div>
+          <div class="final-teasers">
+            <p>
+              <strong>READY FOR A CHALLENGE?</strong><br /><a
+                href="puzzle1.html"
+                >Open Tricirca ↗</a
+              >
+              · <a href="puzzle2.html">Play Nonograms ↗</a>
+            </p>
+            <p>
+              <strong>STILL READING?</strong><br /><button
+                class="paper-link"
+                type="button"
+                data-goto="4"
+              >
+                Turn to the horoscopes →
+              </button>
+            </p>
+          </div>
+          <footer class="paper-footer">
+            <span>THE TOWN CITIZEN · CHRISTMAS EDITION</span><span>6</span>
+          </footer>
+        </article>
+      </div>
+      <nav
+        class="mobile-page-turn"
+        aria-label="Quick newspaper page navigation"
+      >
+        <button type="button" data-prev aria-label="Previous newspaper page">
+          ‹ <span>Previous</span>
+        </button>
+        <span id="mobile-page-count" aria-live="polite">1 / 6</span>
+        <button type="button" data-next aria-label="Next newspaper page">
+          <span>Next</span> ›
+        </button>
+      </nav>
+      <div
+        class="reader-toolbar reader-bottom"
+        aria-label="Newspaper page navigation"
+      >
+        <button class="reader-btn" type="button" data-prev>
+          ← Previous page
+        </button>
+        <span class="reader-hint">Swipe on mobile or use the arrows</span>
+        <button class="reader-btn" type="button" data-next>Next page →</button>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="shell footer-inner">
+        <span>© THE ADVENT HEIST</span
+        ><span>THE TOWN CITIZEN · CHRISTMAS EDITION</span>
+      </div>
+    </footer>
+  </body>
 </html>
