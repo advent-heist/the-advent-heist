@@ -1011,3 +1011,212 @@ button {
     padding: 13px;
   }
 }
+
+/* Chest codes */
+
+.chest-codes {
+  margin-top: 35px;
+}
+
+.chest-codes h2 {
+  margin: 10px 0;
+}
+
+.chest-codes > p {
+  color: var(--muted, #aebbb0);
+  margin-bottom: 22px;
+}
+
+.chest-list {
+  display: grid;
+  gap: 12px;
+}
+
+.chest {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 18px 20px;
+  background: #16201f;
+  border: 1px solid #536057;
+  border-left: 4px solid;
+  border-radius: 6px;
+}
+
+.chest span {
+  color: #f7eed9;
+  font-weight: 600;
+}
+
+.chest strong {
+  color: #aebbb0;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+}
+
+.red-chest {
+  border-left-color: #c45b59;
+}
+
+.blue-chest {
+  border-left-color: #6296d0;
+}
+
+.yellow-chest {
+  border-left-color: #d7b676;
+}
+
+@media (max-width: 760px) {
+  .chest {
+    padding: 15px;
+  }
+}
+
+/* Reduce space above Chest Codes */
+
+#mission-files {
+  padding-bottom: 20px;
+}
+
+#chest-codes {
+  padding-top: 15px;
+  padding-bottom: 60px;
+}
+
+#chest-codes .chest-codes {
+  margin-top: 0;
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  #mission-files {
+    padding-bottom: 10px;
+  }
+
+  #chest-codes {
+    padding-top: 10px;
+    padding-bottom: 40px;
+  }
+}
+
+/* ==========================================
+   THE ADVENT HEIST - PRIZES
+========================================== */
+
+#prizes {
+  padding-top: 20px;
+  padding-bottom: 70px;
+}
+
+#prizes h2 {
+  margin: 10px 0;
+}
+
+.prizes-intro {
+  color: var(--muted, #aebbb0);
+  margin-bottom: 25px;
+}
+
+.prizes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.prize-card {
+  background: #16201f;
+  border: 1px solid #536057;
+  border-top: 3px solid;
+  border-radius: 7px;
+  padding: 30px 18px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.first-place {
+  border-top-color: #d7b676;
+  --prize-colour: #d7b676;
+}
+
+.second-place {
+  border-top-color: #b8c0c5;
+  --prize-colour: #b8c0c5;
+}
+
+.third-place {
+  border-top-color: #b98764;
+  --prize-colour: #b98764;
+}
+
+.prize-icon {
+  color: var(--prize-colour);
+  width: 42px;
+  height: 42px;
+}
+
+.prize-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.prize-position {
+  color: var(--prize-colour);
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+}
+
+.prize-card h3 {
+  color: #f7eed9;
+  font-size: 22px;
+  margin: 0;
+}
+
+.prize-card p {
+  color: #aebbb0;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  margin: 0;
+}
+
+/* Reduce gap between Chest Codes and Prizes */
+
+#chest-codes {
+  padding-bottom: 20px;
+}
+
+/* Mobile-friendly */
+
+@media (max-width: 760px) {
+  #prizes {
+    padding-top: 10px;
+    padding-bottom: 45px;
+  }
+
+  #chest-codes {
+    padding-bottom: 10px;
+  }
+
+  .prizes-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .prize-card {
+    padding: 18px;
+    gap: 8px;
+  }
+
+  .prize-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .prize-card h3 {
+    font-size: 19px;
+  }
+}
