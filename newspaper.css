@@ -695,3 +695,110 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Fawlty Mansion newspaper advertisement */
+
+.renovation-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 240px;
+  object-fit: contain;
+  margin: 12px auto;
+  border: none;
+  filter: grayscale(100%);
+}
+
+.renovation-ad {
+  text-align: center;
+}
+
+.renovation-ad h3 {
+  margin-bottom: 10px;
+}
+
+.renovation-ad strong {
+  display: block;
+  margin-top: 12px;
+}
+
+/* Smaller image on mobile */
+
+@media (max-width: 760px) {
+  .renovation-image {
+    max-height: 180px;
+    margin: 10px auto;
+  }
+}
+
+/* Newspaper links - elegant arrows, no emojis */
+
+.paper a[href="instructions.html"]::after,
+.paper a[href="puzzle1.html"]::after,
+.paper a[href="puzzle2.html"]::after {
+  content: " →";
+  font-family: Georgia, serif;
+  font-size: 0.9em;
+}
+
+/* Vintage newspaper navigation buttons */
+
+.newspaper-action-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.newspaper-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 10px 14px;
+  min-height: 42px;
+
+  background: #23372f;
+  color: #f7eed9 !important;
+  border: 1px solid #a98a50;
+  border-radius: 3px;
+
+  font-family: Georgia, serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none !important;
+
+  transition: background 0.2s, transform 0.2s;
+}
+
+.newspaper-action::after {
+  content: "→";
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+}
+
+.newspaper-action:hover {
+  background: #354d40;
+  color: #fff !important;
+  transform: translateY(-1px);
+}
+
+.newspaper-action:focus-visible {
+  outline: 2px solid #8c6436;
+  outline-offset: 3px;
+}
+
+/* Mobile-friendly buttons */
+
+@media (max-width: 760px) {
+  .newspaper-action-links {
+    gap: 8px;
+  }
+
+  .newspaper-action {
+    padding: 10px 12px;
+    font-size: 12px;
+    min-height: 44px;
+  }
+}

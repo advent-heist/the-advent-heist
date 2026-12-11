@@ -7,6 +7,7 @@
     <title>The Town Citizen | The Advent Heist</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="newspaper.css" />
+    <link rel="stylesheet" href="newspaper-links.css" />
     <script src="newspaper.js" defer></script>
     <script src="script.js" defer></script>
   </head>
@@ -252,11 +253,21 @@
               <p class="ad-quote">Live Music &amp; Fresh Baguettes</p>
               <strong>All December</strong>
             </section>
+
             <section class="paper-ad renovation-ad">
               <p class="ad-caption">TOWN NOTICE</p>
-              <div class="ad-ornament">⌂</div>
+
               <h3>Fawlty Mansion</h3>
+
+              <img
+                src="images/fawlty.png"
+                alt="Fawlty Mansion undergoing restoration"
+                class="renovation-image"
+                loading="lazy"
+              />
+
               <strong>UNDER REFURB</strong>
+
               <p>Restoration work in progress. Thank you for your patience.</p>
             </section>
           </div>
@@ -286,9 +297,7 @@
                 The centre circle of each triangle is the sum of its three
                 corners. What are the missing values?
               </p>
-              <a class="paper-cta" href="puzzle1.html"
-                >Open Tricirca Puzzle ↗</a
-              >
+              <a class="paper-cta" href="puzzle1.html">Open Tricirca Puzzle </a>
             </section>
             <section class="puzzle-paper-card">
               <span class="puzzle-index">PUZZLE NO. 02</span>
@@ -298,7 +307,7 @@
                 Use the number clues to reveal a hidden image. You can fill in
                 the squares directly on the website.
               </p>
-              <a class="paper-cta" href="puzzle2.html">Play Nonograms ↗</a>
+              <a class="paper-cta" href="puzzle2.html">Play Nonograms </a>
             </section>
           </div>
           <div class="paper-notice">
@@ -455,26 +464,25 @@
               regularly and play fairly.
             </p>
             <a href="instructions.html" class="paper-cta"
-              >Read the Full Rules ↗</a
-            >
+              >Read the Full Rules
+            </a>
           </div>
           <div class="final-teasers">
-            <p>
-              <strong>READY FOR A CHALLENGE?</strong><br /><a
-                href="puzzle1.html"
-                >Open Tricirca ↗</a
-              >
-              · <a href="puzzle2.html">Play Nonograms ↗</a>
-            </p>
-            <p>
-              <strong>STILL READING?</strong><br /><button
-                class="paper-link"
-                type="button"
-                data-goto="4"
-              >
-                Turn to the horoscopes →
-              </button>
-            </p>
+            <section class="final-teaser">
+              <h3>READY FOR A CHALLENGE?</h3>
+              <div class="newspaper-action-links">
+                <a href="puzzle1.html" class="newspaper-action">Open Tricirca</a>
+                <a href="puzzle2.html" class="newspaper-action">Play Nonograms</a>
+              </div>
+            </section>
+            <section class="final-teaser">
+              <h3>STILL READING?</h3>
+              <div class="newspaper-action-links">
+                <button class="newspaper-action" type="button" data-goto="4">
+                  Turn to Horoscopes
+                </button>
+              </div>
+            </section>
           </div>
           <footer class="paper-footer">
             <span>THE TOWN CITIZEN · CHRISTMAS EDITION</span><span>6</span>
