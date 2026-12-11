@@ -948,9 +948,66 @@ button {
   display: none !important;
 }
 
-.btn::after {
+#mission-files .card a::after {
   content: "→";
-  margin-left: 8px;
   font-family: Arial, sans-serif;
-  font-size: 15px;
+  font-size: 17px;
+  line-height: 1;
+}
+
+/* Mission file links - gold outlined buttons */
+
+#mission-files .card a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 12px 16px;
+  margin-top: auto;
+
+  color: var(--gold);
+  background: transparent;
+  border: 1px solid var(--gold);
+  border-radius: 5px;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+
+  transition: background 0.2s, color 0.2s;
+}
+
+/* CSS arrow - no emojis */
+
+#mission-files .card a::after {
+  content: "→";
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1;
+}
+
+/* Hover effect */
+
+#mission-files .card a:hover {
+  background: var(--gold);
+  color: #0d1414;
+}
+
+/* Keyboard accessibility */
+
+#mission-files .card a:focus-visible {
+  outline: 2px solid var(--cream);
+  outline-offset: 3px;
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+  #mission-files .card a {
+    width: 100%;
+    min-height: 46px;
+    padding: 13px;
+  }
 }
