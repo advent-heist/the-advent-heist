@@ -890,3 +890,67 @@ button {
     width: 100%;
   }
 }
+
+/* =========================================
+   HOMEPAGE - MOBILE IMPROVEMENTS
+========================================= */
+
+@media (max-width: 760px) {
+  /* Remove unnecessary hero spacing */
+  .hero {
+    min-height: auto;
+    padding-top: 40px;
+    padding-bottom: 10px;
+    gap: 15px;
+    grid-template-columns: 1fr;
+  }
+
+  /* Make the classified artwork more compact */
+  .hero-art {
+    min-height: 290px;
+    padding: 0;
+    margin: 0;
+  }
+
+  .orbit {
+    width: 260px;
+    height: 260px;
+  }
+
+  .case {
+    transform: scale(0.72) rotate(-8deg);
+  }
+
+  /* Bring Mission Files closer */
+  #mission-files {
+    padding-top: 15px;
+    padding-bottom: 50px;
+  }
+
+  #mission-files .section-top {
+    margin-bottom: 22px;
+  }
+
+  /* More compact homepage buttons */
+  .hero .button-row {
+    margin-top: 22px;
+    gap: 10px;
+  }
+
+  .hero .btn {
+    padding: 13px 18px;
+    font-size: 11px;
+  }
+}
+
+/* Remove emoji-style decorations */
+.snow {
+  display: none !important;
+}
+
+.btn::after {
+  content: "→";
+  margin-left: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+}
